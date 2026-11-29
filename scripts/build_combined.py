@@ -58,13 +58,50 @@ white_manual, white_skipped = add_manual(
     whitelist_data, "whitelist.txt", "⚪ VETMA | БС | Ручной | ", 15
 )
 
-profiles = [regular, whitelist_data]
-for profile in profiles:
-    if not profile.get("outbounds") or not profile.get("routing", {}).get("balancers"):
-        raise SystemExit("A profile is missing outbounds or its AUTO balancer")
+def split_happ_entries(profile, manual_prefix, auto_prefix, auto_name):
+    """Expose each manual outbound as its own Happ server; keep one isolated AUTO config."""
+    outbounds = profile.get("outbounds", [])
+    manual_nodes = [x for x in outbounds if str(x.get("tag", "")).startswith(manual_prefix)]
+    auto_nodes = [x for x in outbounds if str(x.get("tag", "")).startswith(auto_prefix)]
+    auxiliary = [x for x in outbounds if x not in manual_nodes and x not in auto_nodes]
+    if len(manual_nodes) != 15 or not auto_nodes:
+        raise SystemExit(f"Expected 15 manual nodes and a non-empty AUTO pool, got {len(manual_nodes)} and {len(auto_nodes)}")
+
+    entries = []
+    for node in manual_nodes:
+        item = json.loads(json.dumps(profile))
+        item["remarks"] = str(node.get("tag", "Manual server"))[:80]
+        item["outbounds"] = auxiliary + [node]
+        item.pop("observatory", None)
+        item.pop("burstObservatory", None)
+        routing = item.setdefault("routing", {})
+        routing.pop("balancers", None)
+        for rule in routing.get("rules", []):
+            if "balancerTag" in rule:
+                rule["outboundTag"] = node["tag"]
+                rule.pop("balancerTag", None)
+        entries.append(item)
+
+    auto_item = json.loads(json.dumps(profile))
+    auto_item["remarks"] = auto_name
+    auto_item["outbounds"] = auxiliary + auto_nodes
+    entries.append(auto_item)
+    return entries
+
+profiles = []
+profiles.extend(split_happ_entries(
+    regular, "vetma-manual-", "vetma-node-", "⚡ VETMA | ОБЫЧНЫЙ AUTO"
+))
+profiles.extend(split_happ_entries(
+    whitelist_data, "⚪ VETMA | БС | Ручной | ", "⚪ VETMA | БС | Узел ", "⚪ VETMA | AUTO БС"
+))
+
+if len(profiles) != 32:
+    raise SystemExit(f"Expected 32 individually selectable Happ entries, got {len(profiles)}")
 
 (root / "vetma.json").write_text(json.dumps(profiles, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 regular_auto = len([x for x in regular["outbounds"] if str(x.get("tag", "")).startswith("vetma-node-")])
 white_auto = len([x for x in whitelist_data["outbounds"] if str(x.get("tag", "")).startswith("⚪ VETMA | БС | Узел ")])
-print(f"One Happ subscription: {regular_manual} regular manual + {regular_auto} regular AUTO nodes; {white_manual} white-list manual + {white_auto} white-list AUTO nodes.")
+print(f"One Happ subscription: {regular_manual} regular manual entries + 1 regular AUTO; {white_manual} white-list manual entries + 1 white-list AUTO.")
+print(f"AUTO pools: {regular_auto} regular nodes; {white_auto} white-list nodes.")
 print(f"Skipped unsupported/duplicate manual lines: regular={regular_skipped}, white-list={white_skipped}")
