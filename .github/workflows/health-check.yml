@@ -1,0 +1,36 @@
+name: Validate VETMA subscriptions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate published files
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("subscriptions")
+          for name in ("regular-auto.json", "whitelist-auto.json"):
+              path = root / name
+              if not path.exists():
+                  print(f"{name}: not published yet")
+                  continue
+              data = json.loads(path.read_text(encoding="utf-8"))
+              profile = data[0] if name == "regular-auto.json" else data
+              assert profile.get("outbounds"), f"{name}: no outbounds"
+              print(f"{name}: JSON valid, {len(profile['outbounds'])} outbounds")
+          for name in ("regular.txt", "whitelist.txt"):
+              path = root / name
+              if path.exists():
+                  nodes = [x for x in path.read_text(encoding="utf-8").splitlines() if "://" in x]
+                  print(f"{name}: {len(nodes)} links")
+          PY
