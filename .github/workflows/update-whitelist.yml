@@ -33,8 +33,10 @@ jobs:
           import json
           from pathlib import Path
           p = json.loads(Path("subscriptions/whitelist-auto.json").read_text(encoding="utf-8"))
+          if isinstance(p, list) and len(p) == 1:
+              p = p[0]
           if not isinstance(p, dict):
-              raise SystemExit("Expected a single Happ/Xray object")
+              raise SystemExit("Expected one Happ/Xray object")
           nodes = [x for x in p.get("outbounds", []) if str(x.get("tag", "")).startswith("⚪ VETMA | БС | Узел ")]
           balancers = [x for x in p.get("routing", {}).get("balancers", []) if x.get("tag") == "vetma-whitelist-auto" and x.get("strategy", {}).get("type") == "leastPing"]
           if len(nodes) < 20 or not balancers:
