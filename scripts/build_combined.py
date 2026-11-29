@@ -92,13 +92,17 @@ def split_happ_entries(profile, manual_prefix, auto_prefix, auto_name):
         entries.append(item)
     return entries
 
-profiles = []
-profiles.extend(split_happ_entries(
+regular_entries = split_happ_entries(
     regular, "vetma-manual-", "vetma-node-", "⚡ VETMA | ОБЫЧНЫЙ AUTO"
-))
-profiles.extend(split_happ_entries(
+)
+whitelist_entries = split_happ_entries(
     whitelist_data, "vetma-bs-manual-", "⚪ VETMA | БС | Узел ", "⚪ VETMA | AUTO БС"
-))
+)
+# Exact Happ order: both AUTO profiles first, then 15 whitelist manual,
+# then 15 regular manual servers.
+profiles = [regular_entries[0], whitelist_entries[0]]
+profiles.extend(whitelist_entries[1:])
+profiles.extend(regular_entries[1:])
 
 if len(profiles) != 32:
     raise SystemExit(f"Expected 32 individually selectable Happ entries, got {len(profiles)}")
