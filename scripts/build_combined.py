@@ -95,7 +95,7 @@ profiles.extend(split_happ_entries(
     regular, "vetma-manual-", "vetma-node-", "⚡ VETMA | ОБЫЧНЫЙ AUTO"
 ))
 profiles.extend(split_happ_entries(
-    whitelist_data, "⚪ VETMA | БС | Ручной | ", "⚪ VETMA | БС | Узел ", "⚪ VETMA | AUTO БС"
+    whitelist_data, "vetma-bs-manual-", "⚪ VETMA | БС | Узел ", "⚪ VETMA | AUTO БС"
 ))
 
 if len(profiles) != 32:
