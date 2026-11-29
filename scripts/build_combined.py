@@ -24,11 +24,9 @@ whitelist_data["remarks"] = "⚪ VETMA | БС + AUTO"
 whitelist_data.setdefault("meta", {})["serverDescription"] = "Ручные серверы белого списка и отдельный AUTO БС"
 
 def add_manual(profile, filename, tag_prefix, auto_prefix):
-    existing = {
-        json.dumps({k: v for k, v in node.items() if k != "tag"}, sort_keys=True)
-        for node in profile.get("outbounds", [])
-        if str(node.get("tag", "")).startswith(auto_prefix)
-    }
+    # Keep manual entries visible even when the same endpoint is also in AUTO.
+    # Deduplicate only repeated entries inside the manual source list.
+    existing = set()
     added = 0
     skipped = 0
     for line in (root / filename).read_text(encoding="utf-8-sig").splitlines():
