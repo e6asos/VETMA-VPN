@@ -55,7 +55,7 @@ regular_manual, regular_skipped = add_manual(
     regular, "regular.txt", "vetma-manual-", 15
 )
 white_manual, white_skipped = add_manual(
-    whitelist_data, "whitelist.txt", "⚪ VETMA | БС | Ручной | ", 15
+    whitelist_data, "whitelist.txt", "vetma-bs-manual-", 15
 )
 
 def split_happ_entries(profile, manual_prefix, auto_prefix, auto_name):
@@ -67,10 +67,17 @@ def split_happ_entries(profile, manual_prefix, auto_prefix, auto_name):
     if len(manual_nodes) != 15 or not auto_nodes:
         raise SystemExit(f"Expected 15 manual nodes and a non-empty AUTO pool, got {len(manual_nodes)} and {len(auto_nodes)}")
 
-    entries = []
+    # Keep both AUTO profiles first in the single Happ subscription.
+    auto_item = json.loads(json.dumps(profile))
+    auto_item["remarks"] = auto_name
+    auto_item["outbounds"] = auxiliary + auto_nodes
+    entries = [auto_item]
+
     for node in manual_nodes:
         item = json.loads(json.dumps(profile))
-        item["remarks"] = str(node.get("tag", "Manual server"))[:80]
+        raw_tag = str(node.get("tag", "Manual server"))
+        # Preserve the original share-link fragment, including its country flag.
+        item["remarks"] = raw_tag.split(" | ", 1)[-1][:80]
         item["outbounds"] = auxiliary + [node]
         item.pop("observatory", None)
         item.pop("burstObservatory", None)
@@ -81,11 +88,6 @@ def split_happ_entries(profile, manual_prefix, auto_prefix, auto_name):
                 rule["outboundTag"] = node["tag"]
                 rule.pop("balancerTag", None)
         entries.append(item)
-
-    auto_item = json.loads(json.dumps(profile))
-    auto_item["remarks"] = auto_name
-    auto_item["outbounds"] = auxiliary + auto_nodes
-    entries.append(auto_item)
     return entries
 
 profiles = []
