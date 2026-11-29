@@ -101,6 +101,17 @@ def finish():
     print(f"End-to-end HTTPS: {len(tested)}/{len(mapping)} nodes passed; {len(nodes)} TLS/REALITY nodes retained.")
     if not nodes:
         raise SystemExit("No TLS/REALITY node passed real HTTPS checks; refusing to publish.")
+    source_map = json.loads(SOURCE_MAP.read_text(encoding="utf-8"))
+    source_lines = {item["tag"]: item["line"] for item in source_map}
+    selected_lines = []
+    for index, node in enumerate(nodes, 1):
+        original_tag = node["tag"]
+        original_line = source_lines.get(original_tag)
+        node["tag"] = f"vetma-node-{index:03d} | Сервер {index:03d}"
+        if original_line:
+            uri = original_line.split("#", 1)[0]
+            label = f"VETMA | Сервер {index:03d}"
+            selected_lines.append(uri + "#" + quote(label, safe=""))
     tags = [x["tag"] for x in nodes]
     profile["outbounds"] = nodes + [
         {"tag": "direct", "protocol": "freedom"},
@@ -120,14 +131,6 @@ def finish():
 
     # Keep the regular share-link subscription in sync with the exact same
     # individually HTTPS-tested TLS/REALITY nodes used by AutoSelect.
-    source_map = json.loads(SOURCE_MAP.read_text(encoding="utf-8"))
-    source_lines = {item["tag"]: item["line"] for item in source_map}
-    selected_lines = []
-    for index, tag in enumerate(tags, 1):
-        if tag in source_lines:
-            uri = source_lines[tag].split("#", 1)[0]
-            label = f"VETMA | Сервер {index:03d}"
-            selected_lines.append(uri + "#" + quote(label, safe=""))
     if len(selected_lines) < 3:
         raise SystemExit(
             f"Only {len(selected_lines)} individually tested subscription nodes; refusing to publish."
