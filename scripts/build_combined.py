@@ -11,12 +11,14 @@ from build_autoselect import convert
 root = Path("subscriptions")
 regular_data = json.loads((root / "regular-auto.json").read_text(encoding="utf-8"))
 whitelist_data = json.loads((root / "whitelist-auto.json").read_text(encoding="utf-8"))
+if isinstance(whitelist_data, list) and len(whitelist_data) == 1:
+    whitelist_data = whitelist_data[0]
 
 if not isinstance(regular_data, list) or len(regular_data) != 1:
     raise SystemExit("regular-auto.json must contain exactly one Happ/Xray profile")
 regular = regular_data[0]
 if not isinstance(whitelist_data, dict):
-    raise SystemExit("whitelist-auto.json must contain one Happ/Xray profile")
+    raise SystemExit("whitelist-auto.json must contain one Happ/Xray profile object")
 
 regular["remarks"] = "⚡ VETMA | ОБЫЧНЫЕ + AUTO"
 regular.setdefault("meta", {})["serverDescription"] = "Ручные обычные серверы и отдельный обычный AUTO"
