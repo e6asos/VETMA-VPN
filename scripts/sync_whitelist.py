@@ -70,7 +70,30 @@ translations = {
     "Russia":"Россия","Austria":"Австрия","Belgium":"Бельгия","Czechia":"Чехия",
     "Denmark":"Дания","Estonia":"Эстония","Spain":"Испания","Italy":"Италия",
     "Latvia":"Латвия","Lithuania":"Литва","Norway":"Норвегия","Romania":"Румыния",
-    "Ukraine":"Украина","Australia":"Австралия","Brazil":"Бразилия","Ireland":"Ирландия"
+    "Ukraine":"Украина","Australia":"Австралия","Brazil":"Бразилия","Ireland":"Ирландия",
+    "Albania":"Албания","Bulgaria":"Болгария","Croatia":"Хорватия","Greece":"Греция",
+    "Hungary":"Венгрия","Iceland":"Исландия","Israel":"Израиль","Mexico":"Мексика",
+    "Moldova":"Молдова","Portugal":"Португалия","Serbia":"Сербия","Slovakia":"Словакия",
+    "South Korea":"Южная Корея","Taiwan":"Тайвань","Turkey":"Турция","Ukraine":"Украина"
+}
+country_flags = {
+    "Germany":"🇩🇪","Netherlands":"🇳🇱","France":"🇫🇷","Sweden":"🇸🇪",
+    "United Kingdom":"🇬🇧","United States":"🇺🇸","Finland":"🇫🇮","Poland":"🇵🇱",
+    "Switzerland":"🇨🇭","Canada":"🇨🇦","Japan":"🇯🇵","Singapore":"🇸🇬",
+    "Turkey":"🇹🇷","Russia":"🇷🇺","Austria":"🇦🇹","Belgium":"🇧🇪",
+    "Czechia":"🇨🇿","Denmark":"🇩🇰","Estonia":"🇪🇪","Spain":"🇪🇸",
+    "Italy":"🇮🇹","Latvia":"🇱🇻","Lithuania":"🇱🇹","Norway":"🇳🇴",
+    "Romania":"🇷🇴","Ukraine":"🇺🇦","Australia":"🇦🇺","Brazil":"🇧🇷",
+    "Ireland":"🇮🇪","Albania":"🇦🇱","Bulgaria":"🇧🇬","Croatia":"🇭🇷",
+    "Greece":"🇬🇷","Hungary":"🇭🇺","Iceland":"🇮🇸","Israel":"🇮🇱",
+    "Mexico":"🇲🇽","Moldova":"🇲🇩","Portugal":"🇵🇹","Serbia":"🇷🇸",
+    "Slovakia":"🇸🇰","South Korea":"🇰🇷","Taiwan":"🇹🇼"
+}
+# The two oldest endpoints had their country removed from upstream labels;
+# keep their known country markers instead of publishing flagless names.
+host_flags = {
+    "sw-api.telemetryapi.org": "🇩🇪",
+    "files-qzgs.login.opendns.stream": "🇫🇷"
 }
 counts = {}
 for line in raw.splitlines():
@@ -89,11 +112,17 @@ for line in raw.splitlines():
     seen.add(uri)
     old_name = unquote(line.split("#", 1)[1]) if "#" in line else ""
     country = next((name for name in translations if name in old_name), None)
+    flag = next((
+        old_name[i:i+2] for i in range(len(old_name) - 1)
+        if 0x1F1E6 <= ord(old_name[i]) <= 0x1F1FF
+        and 0x1F1E6 <= ord(old_name[i+1]) <= 0x1F1FF
+    ), "")
+    flag = flag or (country_flags.get(country, "") if country else "") or host_flags.get(p.hostname, "🌐")
     if country:
         counts[country] = counts.get(country, 0) + 1
-        label = f"⚪ VETMA | БС | {translations[country]} {counts[country]:02d}"
+        label = f"{flag} VETMA | БС | {translations[country]} {counts[country]:02d}"
     else:
-        label = f"⚪ VETMA | БС | Узел {len(seen):03d}"
+        label = f"{flag} VETMA | БС | Сервер {len(seen):03d}"
     out.append(uri + "#" + quote(label, safe=""))
 
 if len(seen) < 20:
