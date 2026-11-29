@@ -6,13 +6,13 @@ import subprocess
 import sys
 from pathlib import Path
 
-CONFIG = Path("autoselect.json")
+CONFIG = Path("subscriptions/regular-auto.json")
 TEST_CONFIG = Path("node-test-config.json")
 MAP = Path("node-test-map.json")
 SOURCE_MAP = Path("node-source-map.json")
-SUBSCRIPTION = Path("subscription.txt")
+SUBSCRIPTION = Path("subscriptions/regular.txt")
 BASE_PORT = 21000
-MAX_NODES = 120
+MAX_NODES = 300
 URLS = (
     "https://cp.cloudflare.com/generate_204",
     "https://www.google.com/generate_204",
