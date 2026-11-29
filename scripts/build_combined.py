@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Build one Happ subscription containing both VETMA connection modes."""
+"""Build one Happ subscription with manual nodes and two isolated AUTO modes."""
 import json
+import sys
 from pathlib import Path
+from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_autoselect import convert
 
 root = Path("subscriptions")
 regular_data = json.loads((root / "regular-auto.json").read_text(encoding="utf-8"))
@@ -13,10 +18,45 @@ regular = regular_data[0]
 if not isinstance(whitelist_data, dict):
     raise SystemExit("whitelist-auto.json must contain one Happ/Xray profile")
 
-regular["remarks"] = "⚡ VETMA | ОБЫЧНЫЙ AUTO"
-regular.setdefault("meta", {})["serverDescription"] = "Обычные серверы • автоматический выбор по задержке"
-whitelist_data["remarks"] = "⚪ VETMA | AUTO БС"
-whitelist_data.setdefault("meta", {})["serverDescription"] = "Серверы белого списка • отдельный автоматический выбор"
+regular["remarks"] = "⚡ VETMA | ОБЫЧНЫЕ + AUTO"
+regular.setdefault("meta", {})["serverDescription"] = "Ручные обычные серверы и отдельный обычный AUTO"
+whitelist_data["remarks"] = "⚪ VETMA | БС + AUTO"
+whitelist_data.setdefault("meta", {})["serverDescription"] = "Ручные серверы белого списка и отдельный AUTO БС"
+
+def add_manual(profile, filename, tag_prefix, auto_prefix):
+    existing = {
+        json.dumps({k: v for k, v in node.items() if k != "tag"}, sort_keys=True)
+        for node in profile.get("outbounds", [])
+        if str(node.get("tag", "")).startswith(auto_prefix)
+    }
+    added = 0
+    skipped = 0
+    for line in (root / filename).read_text(encoding="utf-8-sig").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "://" not in line:
+            continue
+        try:
+            name, outbound = convert(line)
+            fingerprint = json.dumps(outbound, sort_keys=True)
+            if fingerprint in existing:
+                continue
+            existing.add(fingerprint)
+            outbound["tag"] = f"{tag_prefix}{added + 1:03d} | {name[:90]}"
+            profile["outbounds"].insert(-2 if len(profile["outbounds"]) >= 2 else len(profile["outbounds"]), outbound)
+            added += 1
+        except Exception as exc:
+            skipped += 1
+            print(f"Skipping manual node from {filename}: {exc}")
+    if added == 0:
+        raise SystemExit(f"No compatible manual nodes were added from {filename}")
+    return added, skipped
+
+regular_manual, regular_skipped = add_manual(
+    regular, "regular.txt", "vetma-manual-", "vetma-node-"
+)
+white_manual, white_skipped = add_manual(
+    whitelist_data, "whitelist.txt", "⚪ VETMA | БС | Ручной | ", "⚪ VETMA | БС | Узел "
+)
 
 profiles = [regular, whitelist_data]
 for profile in profiles:
@@ -24,6 +64,7 @@ for profile in profiles:
         raise SystemExit("A profile is missing outbounds or its AUTO balancer")
 
 (root / "vetma.json").write_text(json.dumps(profiles, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-regular_nodes = len([x for x in regular["outbounds"] if str(x.get("tag", "")).startswith("vetma-node-")])
-white_nodes = len([x for x in whitelist_data["outbounds"] if str(x.get("tag", "")).startswith("⚪ VETMA | БС | Узел ")])
-print(f"Built one Happ subscription: {regular_nodes} regular AUTO nodes + {white_nodes} white-list AUTO nodes.")
+regular_auto = len([x for x in regular["outbounds"] if str(x.get("tag", "")).startswith("vetma-node-")])
+white_auto = len([x for x in whitelist_data["outbounds"] if str(x.get("tag", "")).startswith("⚪ VETMA | БС | Узел ")])
+print(f"One Happ subscription: {regular_manual} regular manual + {regular_auto} regular AUTO nodes; {white_manual} white-list manual + {white_auto} white-list AUTO nodes.")
+print(f"Skipped unsupported/duplicate manual lines: regular={regular_skipped}, white-list={white_skipped}")
