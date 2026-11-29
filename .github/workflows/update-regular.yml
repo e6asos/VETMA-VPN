@@ -1,5 +1,6 @@
 name: Update regular VPN pool
 # Separate regular feed; writes are serialized with the white-list publisher.
+# Rebuild the combined Happ file after changes to the pool builder.
 # Publish only after individual HTTPS checks and Xray config validation.
 
 on:
