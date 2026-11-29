@@ -36,7 +36,9 @@ export default {
     const headers = new Headers(upstream.headers);
     headers.set("Content-Type", "application/json; charset=utf-8");
     headers.set("profile-title", "VETMA VPN");
+    headers.set("profile-update-interval", "1");
     headers.set("support-url", "https://t.me/amvkm");
+    headers.set("profile-web-page-url", "https://t.me/amvkm");
     headers.set("Access-Control-Allow-Origin", "*");
     headers.set("Cache-Control", "public, max-age=60");
 
