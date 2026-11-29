@@ -199,8 +199,7 @@ def main(source, target):
             seen.add(fingerprint)
             # Keep the stable selector prefix and append a readable node label.
             # This preserves one AutoSelect profile while naming its internal nodes.
-            display_name = name.strip() or "Сервер"
-            display_name = display_name.removeprefix("VETMA |").strip()
+            display_name = f"Сервер {len(outbounds)+1:03d}"
             country_names = {
                 "Germany": "Германия", "Netherlands": "Нидерланды",
                 "France": "Франция", "Sweden": "Швеция",
