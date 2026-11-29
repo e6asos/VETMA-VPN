@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/workflows/update-whitelist.yml"
       - "scripts/sync_whitelist.py"
+      - "scripts/build_combined.py"
 
 permissions:
   contents: write
