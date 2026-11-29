@@ -1,0 +1,118 @@
+name: Update regular VPN pool
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-regular.yml"
+      - "scripts/build_autoselect.py"
+      - "scripts/test_nodes.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vetma-regular-pool
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public feeds
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 "https://radarhub.top/v2ray.txt" -o radarhub.b64
+          curl -fL --retry 3 "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/all.txt" -o telega.b64
+      - name: Normalize candidate links
+        run: |
+          python3 - <<'PY'
+          import base64, json
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          allowed = {"vless", "vmess", "trojan", "ss"}
+          rows, seen = [], set()
+          for name in ("telega.b64", "radarhub.b64"):
+              raw = b"".join(Path(name).read_bytes().split())
+              try:
+                  decoded = base64.b64decode(raw + b"=" * (-len(raw) % 4), validate=False).decode("utf-8")
+              except Exception as exc:
+                  print(f"Skip feed {name}: {exc}")
+                  continue
+              for line in decoded.splitlines():
+                  line = line.strip()
+                  if "://" not in line:
+                      continue
+                  scheme = line.split("://", 1)[0].lower()
+                  if scheme not in allowed:
+                      continue
+                  uri = line.split("#", 1)[0]
+                  if uri in seen:
+                      continue
+                  try:
+                      if scheme == "vmess":
+                          payload = uri.split("://",1)[1]
+                          data = json.loads(base64.urlsafe_b64decode(payload + "=" * (-len(payload) % 4)))
+                          host, port = data.get("add"), int(data.get("port"))
+                      else:
+                          p = urlsplit(uri)
+                          host, port = p.hostname, p.port
+                      if not host or not port or not (1 <= int(port) <= 65535):
+                          continue
+                  except Exception:
+                      continue
+                  seen.add(uri)
+                  rows.append(line)
+                  if len(rows) >= 300:
+                      break
+              if len(rows) >= 300:
+                  break
+          if len(rows) < 5:
+              raise SystemExit(f"Only {len(rows)} parseable candidates; refusing update")
+          header = [
+              "#profile-title: VETMA VPN",
+              "#profile-update-interval: 1",
+              "#profile-web-page-url: https://github.com/e6asos/VETMA-VPN"
+          ]
+          Path("subscriptions/regular.txt").write_text("\n".join(header + rows) + "\n", encoding="utf-8")
+          print(f"Collected {len(rows)} unique regular candidates.")
+          PY
+      - name: Build full-pool AUTO candidate profile
+        run: python3 scripts/build_autoselect.py subscriptions/regular.txt subscriptions/regular-auto.json
+      - name: Prepare individual HTTPS tests
+        run: python3 scripts/test_nodes.py prepare
+      - name: Validate test config
+        run: docker run --rm -v "$PWD:/config:ro" ghcr.io/xtls/xray-core:26.9.9 run -test -c /config/node-test-config.json
+      - name: Test nodes through real HTTPS
+        run: |
+          set -e
+          docker run -d --name vetma-xray-tests --network host -v "$PWD:/config:ro" ghcr.io/xtls/xray-core:26.9.9 run -c /config/node-test-config.json
+          trap 'docker logs vetma-xray-tests 2>&1 | tail -80; docker rm -f vetma-xray-tests >/dev/null 2>&1 || true' EXIT
+          sleep 6
+          python3 scripts/test_nodes.py finish
+          docker rm -f vetma-xray-tests >/dev/null
+          trap - EXIT
+      - name: Validate final Happ profile
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = json.loads(Path("subscriptions/regular-auto.json").read_text(encoding="utf-8"))
+          if not isinstance(p, list) or len(p) != 1:
+              raise SystemExit("AUTO profile must be a one-element Happ array")
+          Path("regular-xray-check.json").write_text(json.dumps(p[0]), encoding="utf-8")
+          PY
+          docker run --rm -v "$PWD:/config:ro" ghcr.io/xtls/xray-core:26.9.9 run -test -c /config/regular-xray-check.json
+      - name: Publish only verified outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add subscriptions/regular.txt subscriptions/regular-auto.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh verified regular VPN pool"
+            git push
+          fi
