@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ VETMA | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "VETMA VPN • 38 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "VETMA VPN • 37 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -65,7 +65,7 @@
             "shortId": "b4"
           }
         },
-        "tag": "vetma-node-001 | 🛡️+Белый+список+РФ+#01+•+VLESS+(508ms)"
+        "tag": "vetma-node-001 | Сервер 001"
       },
       {
         "protocol": "vless",
@@ -95,7 +95,7 @@
             ]
           }
         },
-        "tag": "vetma-node-003 | 🛡️+Белый+список+РФ+#03+•+VLESS+(545ms)"
+        "tag": "vetma-node-003 | Сервер 003"
       },
       {
         "protocol": "vless",
@@ -124,7 +124,7 @@
             "shortId": "0990d22f"
           }
         },
-        "tag": "vetma-node-004 | ✨+Gemini+&+NotebookLM+#01+•+🇺🇸+[US]+VLESS+(3854ms)"
+        "tag": "vetma-node-004 | Сервер 004"
       },
       {
         "protocol": "vless",
@@ -155,7 +155,7 @@
             "shortId": "bcefc042d39188e0"
           }
         },
-        "tag": "vetma-node-005 | ✨+Gemini+&+NotebookLM+#02+•+🇩🇪+[DE]+VLESS+(369ms)"
+        "tag": "vetma-node-005 | Сервер 005"
       },
       {
         "protocol": "vless",
@@ -184,7 +184,7 @@
             "shortId": "ef1d3554c652a436"
           }
         },
-        "tag": "vetma-node-006 | ▶️+Для+YouTube+#04+•+🇳🇱+[NL]+VLESS+(1308ms)"
+        "tag": "vetma-node-006 | Сервер 006"
       },
       {
         "protocol": "vless",
@@ -213,7 +213,7 @@
             "shortId": "e9f4f534fd"
           }
         },
-        "tag": "vetma-node-007 | 🇩🇪+DE+#04+•+VLESS+Reality+(3056ms)"
+        "tag": "vetma-node-007 | Сервер 007"
       },
       {
         "protocol": "vless",
@@ -242,7 +242,7 @@
             "shortId": "8debcf36f1cc69ff"
           }
         },
-        "tag": "vetma-node-008 | 🇬🇧+GB+#02+•+VLESS+Reality+(1281ms)"
+        "tag": "vetma-node-008 | Сервер 008"
       },
       {
         "protocol": "vless",
@@ -270,7 +270,7 @@
             "shortId": "b362b8261b8be88f"
           }
         },
-        "tag": "vetma-node-009 | 🇺🇸+US+#04+•+VLESS+Reality+(1553ms)"
+        "tag": "vetma-node-009 | Сервер 009"
       },
       {
         "protocol": "vless",
@@ -301,7 +301,7 @@
             "shortId": "50a749f0eccb628c"
           }
         },
-        "tag": "vetma-node-010 | 🇳🇱+NL+#02+•+VLESS+Reality+(1567ms)"
+        "tag": "vetma-node-010 | Сервер 010"
       },
       {
         "protocol": "vless",
@@ -330,36 +330,39 @@
             "shortId": "d06d78e974491b6e"
           }
         },
-        "tag": "vetma-node-011 | 🇷🇴+RO+#01+•+VLESS+Reality+(1354ms)"
+        "tag": "vetma-node-011 | Сервер 011"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "45.90.59.15",
-              "port": 443,
+              "address": "85.208.69.43",
+              "port": 33055,
               "users": [
                 {
-                  "id": "3950b45e-740d-4dca-ac95-505ec8534592",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "xhttp",
           "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "mode": "auto"
+          },
           "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "random",
-            "publicKey": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-            "shortId": "19253fae84102271"
+            "serverName": "yandex.ru",
+            "fingerprint": "firefox",
+            "publicKey": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
+            "shortId": "77"
           }
         },
-        "tag": "vetma-node-012 | 🇨🇭+CH+#01+•+VLESS+Reality+(2135ms)"
+        "tag": "vetma-node-013 | Сервер 013"
       },
       {
         "protocol": "vless",
@@ -388,7 +391,7 @@
             "shortId": "aaf5efcafe9a1b1e"
           }
         },
-        "tag": "vetma-node-014 | 🇸🇨+SC+#01+•+VLESS+Reality+(1549ms)"
+        "tag": "vetma-node-014 | Сервер 014"
       },
       {
         "protocol": "vless",
@@ -417,7 +420,7 @@
             "shortId": "c92cbef726ee8169"
           }
         },
-        "tag": "vetma-node-015 | 🇸🇬+SG+#01+•+VLESS+Reality+(2403ms)"
+        "tag": "vetma-node-015 | Сервер 015"
       },
       {
         "protocol": "vless",
@@ -446,7 +449,7 @@
             "shortId": "c39cc7310a"
           }
         },
-        "tag": "vetma-node-098 | 🇩🇪 Германия 09"
+        "tag": "vetma-node-098 | Сервер 098"
       },
       {
         "protocol": "vmess",
@@ -473,7 +476,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-016 | 🇳🇱 Нидерланды 01"
+        "tag": "vetma-node-016 | Сервер 016"
       },
       {
         "protocol": "vmess",
@@ -500,7 +503,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-020 | 🇫🇷 Франция 02"
+        "tag": "vetma-node-020 | Сервер 020"
       },
       {
         "protocol": "vmess",
@@ -527,7 +530,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-027 | 🇸🇪 Швеция 01"
+        "tag": "vetma-node-027 | Сервер 027"
       },
       {
         "protocol": "vmess",
@@ -554,7 +557,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-030 | 🇸🇪 Швеция 03"
+        "tag": "vetma-node-030 | Сервер 030"
       },
       {
         "protocol": "vmess",
@@ -581,7 +584,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-051 | 🇩🇪 Германия 07"
+        "tag": "vetma-node-051 | Сервер 051"
       },
       {
         "protocol": "vmess",
@@ -608,7 +611,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-072 | 🇫🇷 Франция 12"
+        "tag": "vetma-node-072 | Сервер 072"
       },
       {
         "protocol": "vmess",
@@ -635,7 +638,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-083 | 🇬🇧 Великобритания 04"
+        "tag": "vetma-node-083 | Сервер 083"
       },
       {
         "protocol": "vmess",
@@ -662,7 +665,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-096 | 🇫🇷 Франция 22"
+        "tag": "vetma-node-096 | Сервер 096"
       },
       {
         "protocol": "vmess",
@@ -689,34 +692,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-104 | 🇫🇷 Франция 25"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "154.47.19.225",
-              "port": 1270,
-              "users": [
-                {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xmfhlpy.com",
-            "fingerprint": "chrome"
-          }
-        },
-        "tag": "vetma-node-115 | 🇦🇹 Австрия 03"
+        "tag": "vetma-node-104 | Сервер 104"
       },
       {
         "protocol": "vmess",
@@ -743,7 +719,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-118 | 🇳🇱 Нидерланды 62"
+        "tag": "vetma-node-118 | Сервер 118"
       },
       {
         "protocol": "vmess",
@@ -770,7 +746,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-145 | 🇺🇸 США 020"
+        "tag": "vetma-node-145 | Сервер 145"
       },
       {
         "protocol": "vmess",
@@ -797,7 +773,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-153 | 🇺🇸 США 027"
+        "tag": "vetma-node-153 | Сервер 153"
       },
       {
         "protocol": "vmess",
@@ -824,7 +800,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-164 | 🇺🇸 США 037"
+        "tag": "vetma-node-164 | Сервер 164"
       },
       {
         "protocol": "vmess",
@@ -851,7 +827,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-167 | 🇺🇸 США 039"
+        "tag": "vetma-node-167 | Сервер 167"
       },
       {
         "protocol": "vmess",
@@ -878,7 +854,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-170 | 🇺🇸 США 042"
+        "tag": "vetma-node-170 | Сервер 170"
       },
       {
         "protocol": "vmess",
@@ -905,7 +881,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-176 | 🇺🇸 США 050"
+        "tag": "vetma-node-176 | Сервер 176"
       },
       {
         "protocol": "vmess",
@@ -932,7 +908,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-183 | 🇺🇸 США 060"
+        "tag": "vetma-node-183 | Сервер 183"
       },
       {
         "protocol": "vmess",
@@ -959,7 +935,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-185 | 🇺🇸 США 062"
+        "tag": "vetma-node-185 | Сервер 185"
       },
       {
         "protocol": "vmess",
@@ -986,7 +962,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-192 | 🇺🇸 США 073"
+        "tag": "vetma-node-192 | Сервер 192"
       },
       {
         "protocol": "vmess",
@@ -1013,7 +989,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-196 | 🇺🇸 США 079"
+        "tag": "vetma-node-196 | Сервер 196"
       },
       {
         "protocol": "vmess",
@@ -1040,7 +1016,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-199 | 🇺🇸 США 082"
+        "tag": "vetma-node-199 | Сервер 199"
       },
       {
         "protocol": "vmess",
@@ -1067,7 +1043,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-204 | 🇺🇸 США 094"
+        "tag": "vetma-node-204 | Сервер 204"
       },
       {
         "protocol": "vmess",
@@ -1094,7 +1070,7 @@
             "fingerprint": "chrome"
           }
         },
-        "tag": "vetma-node-212 | 🇺🇸 США 102"
+        "tag": "vetma-node-212 | Сервер 212"
       },
       {
         "tag": "direct",
@@ -1120,7 +1096,7 @@
           "selector": [
             "vetma-node-"
           ],
-          "fallbackTag": "vetma-node-001 | 🛡️+Белый+список+РФ+#01+•+VLESS+(508ms)",
+          "fallbackTag": "vetma-node-001 | Сервер 001",
           "strategy": {
             "type": "leastPing"
           }
