@@ -5,6 +5,7 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 CONFIG = Path("subscriptions/regular-auto.json")
 TEST_CONFIG = Path("node-test-config.json")
@@ -121,7 +122,12 @@ def finish():
     # individually HTTPS-tested TLS/REALITY nodes used by AutoSelect.
     source_map = json.loads(SOURCE_MAP.read_text(encoding="utf-8"))
     source_lines = {item["tag"]: item["line"] for item in source_map}
-    selected_lines = [source_lines[tag] for tag in tags if tag in source_lines]
+    selected_lines = []
+    for index, tag in enumerate(tags, 1):
+        if tag in source_lines:
+            uri = source_lines[tag].split("#", 1)[0]
+            label = f"VETMA | Сервер {index:03d}"
+            selected_lines.append(uri + "#" + quote(label, safe=""))
     if len(selected_lines) < 3:
         raise SystemExit(
             f"Only {len(selected_lines)} individually tested subscription nodes; refusing to publish."
