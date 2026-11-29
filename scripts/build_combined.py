@@ -23,7 +23,7 @@ regular.setdefault("meta", {})["serverDescription"] = "Ручные обычны
 whitelist_data["remarks"] = "⚪ VETMA | БС + AUTO"
 whitelist_data.setdefault("meta", {})["serverDescription"] = "Ручные серверы белого списка и отдельный AUTO БС"
 
-def add_manual(profile, filename, tag_prefix, auto_prefix):
+def add_manual(profile, filename, tag_prefix, limit=15):
     # Keep manual entries visible even when the same endpoint is also in AUTO.
     # Deduplicate only repeated entries inside the manual source list.
     existing = set()
@@ -42,18 +42,20 @@ def add_manual(profile, filename, tag_prefix, auto_prefix):
             outbound["tag"] = f"{tag_prefix}{added + 1:03d} | {name[:90]}"
             profile["outbounds"].insert(-2 if len(profile["outbounds"]) >= 2 else len(profile["outbounds"]), outbound)
             added += 1
+            if added >= limit:
+                break
         except Exception as exc:
             skipped += 1
             print(f"Skipping manual node from {filename}: {exc}")
-    if added == 0:
-        raise SystemExit(f"No compatible manual nodes were added from {filename}")
+    if added != limit:
+        raise SystemExit(f"Expected {limit} manual nodes from {filename}, got {added}; refusing to publish an incomplete profile")
     return added, skipped
 
 regular_manual, regular_skipped = add_manual(
-    regular, "regular.txt", "vetma-manual-", "vetma-node-"
+    regular, "regular.txt", "vetma-manual-", 15
 )
 white_manual, white_skipped = add_manual(
-    whitelist_data, "whitelist.txt", "⚪ VETMA | БС | Ручной | ", "⚪ VETMA | БС | Узел "
+    whitelist_data, "whitelist.txt", "⚪ VETMA | БС | Ручной | ", 15
 )
 
 profiles = [regular, whitelist_data]
