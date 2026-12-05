@@ -2,7 +2,7 @@
   {
     "remarks": "⚡ VETMA | АВТОВЫБОР",
     "meta": {
-      "serverDescription": "VETMA VPN • 67 серверов прошли индивидуальный HTTPS-тест"
+      "serverDescription": "VETMA VPN • 73 серверов прошли индивидуальный HTTPS-тест"
     },
     "log": {
       "loglevel": "warning"
@@ -74,11 +74,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "6576a2x.nl28.nodegate.club",
+              "address": "bd5102t.de21.nodegate.club",
               "port": 443,
               "users": [
                 {
-                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+                  "id": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
                   "encryption": "none"
                 }
               ]
@@ -89,15 +89,14 @@
           "network": "xhttp",
           "security": "reality",
           "xhttpSettings": {
-            "path": "/88cec31ea503",
+            "path": "/",
             "mode": "auto"
           },
           "realitySettings": {
-            "serverName": "6576a2x.nl28.nodegate.club",
+            "serverName": "bd5102t.de21.nodegate.club",
             "fingerprint": "firefox",
-            "publicKey": "jPYbl56h3reQ4aEkz9aITViMgn2YuFFcRc53ZrBWLi0",
-            "shortId": "a47bf9147238841e",
-            "spiderX": "/"
+            "publicKey": "Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c",
+            "shortId": "f1e461de00591667"
           }
         },
         "tag": "vetma-node-002 | Сервер 002"
@@ -136,11 +135,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "194.122.84.180",
+              "address": "8.220.198.29",
               "port": 443,
               "users": [
                 {
-                  "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+                  "id": "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -152,13 +151,42 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "fr3.starmy.store",
+            "serverName": "www.cloudflare.com",
             "fingerprint": "firefox",
-            "publicKey": "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0",
-            "shortId": "ee91aef543760cea"
+            "publicKey": "8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4",
+            "shortId": "ad9e6079"
           }
         },
         "tag": "vetma-node-004 | Сервер 004"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "51.161.204.242",
+              "port": 443,
+              "users": [
+                {
+                  "id": "3c778768-d511-4221-8be3-3eba45640e9e",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24",
+            "shortId": "d432fe14bbdc17f6"
+          }
+        },
+        "tag": "vetma-node-005 | Сервер 005"
       },
       {
         "protocol": "vless",
@@ -187,18 +215,18 @@
             "shortId": "1b430b2d"
           }
         },
-        "tag": "vetma-node-005 | Сервер 005"
+        "tag": "vetma-node-006 | Сервер 006"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "78.40.209.80",
-              "port": 8443,
+              "address": "217.60.147.54",
+              "port": 443,
               "users": [
                 {
-                  "id": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
+                  "id": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
                   "encryption": "none"
                 }
               ]
@@ -206,20 +234,20 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/fb807c95ba03",
-            "mode": "auto"
+          "network": "grpc",
+          "security": "tls",
+          "grpcSettings": {
+            "serviceName": ""
           },
-          "realitySettings": {
-            "serverName": "fi4.setlocation.top",
-            "fingerprint": "firefox",
-            "publicKey": "QU4n3DF9dYHCdZt3YYw-SqYfKUkmWotvdC3dYXDVOVk",
-            "shortId": "3e3d7181236de369"
+          "tlsSettings": {
+            "serverName": "217.60.147.54",
+            "fingerprint": "edge",
+            "alpn": [
+              "http/1.1"
+            ]
           }
         },
-        "tag": "vetma-node-006 | Сервер 006"
+        "tag": "vetma-node-007 | Сервер 007"
       },
       {
         "protocol": "vless",
@@ -248,35 +276,6 @@
             "shortId": "a3a578ab"
           }
         },
-        "tag": "vetma-node-007 | Сервер 007"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "94.183.221.207",
-              "port": 9443,
-              "users": [
-                {
-                  "id": "ad295072-0049-4981-a9aa-6314c43e87e5",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "n3.fernstatic.com",
-            "fingerprint": "firefox",
-            "publicKey": "LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI",
-            "shortId": "bc7b676b8ed7b300"
-          }
-        },
         "tag": "vetma-node-008 | Сервер 008"
       },
       {
@@ -284,11 +283,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "87.199.205.28",
+              "address": "67.209.184.133",
               "port": 443,
               "users": [
                 {
-                  "id": "501a2da5-cb22-4a3f-915e-e3b821d1d62d",
+                  "id": "96ebc166-565c-474f-9712-7990b55c368a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -300,10 +299,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "vkvd754.okcdn.ru",
+            "serverName": "www.bing.com",
             "fingerprint": "firefox",
-            "publicKey": "W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw",
-            "shortId": "ef1d3554c652a436"
+            "publicKey": "Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0",
+            "shortId": "ad09494d431b2b92"
           }
         },
         "tag": "vetma-node-009 | Сервер 009"
@@ -313,28 +312,26 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.8.64.253",
+              "address": "45.144.112.55",
               "port": 443,
               "users": [
                 {
-                  "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-                  "encryption": "none"
+                  "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "tcp",
           "security": "reality",
-          "grpcSettings": {
-            "serviceName": "204adda7e3da"
-          },
           "realitySettings": {
-            "serverName": "717252g.nl8.h1clayd.click",
-            "fingerprint": "firefox",
-            "publicKey": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-            "shortId": "d3bd772514c87d28"
+            "serverName": "yahoo.com",
+            "fingerprint": "random",
+            "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+            "shortId": "c39cc7310a"
           }
         },
         "tag": "vetma-node-010 | Сервер 010"
@@ -372,11 +369,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "209.50.50.174",
-              "port": 443,
+              "address": "94.183.221.207",
+              "port": 9443,
               "users": [
                 {
-                  "id": "41b8b7e5-17bc-496e-a725-125545bb2c57",
+                  "id": "ad295072-0049-4981-a9aa-6314c43e87e5",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -388,10 +385,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.microsoft.com",
+            "serverName": "n3.fernstatic.com",
             "fingerprint": "firefox",
-            "publicKey": "SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18",
-            "shortId": "12"
+            "publicKey": "LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI",
+            "shortId": "bc7b676b8ed7b300"
           }
         },
         "tag": "vetma-node-012 | Сервер 012"
@@ -401,11 +398,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.144.112.55",
+              "address": "147.45.61.144",
               "port": 443,
               "users": [
                 {
-                  "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+                  "id": "04812b68-47ad-48ee-b96d-ab9127679634",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -417,10 +414,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "yahoo.com",
-            "fingerprint": "random",
-            "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-            "shortId": "c39cc7310a"
+            "serverName": "s2.frenchymyrsep.click",
+            "fingerprint": "firefox",
+            "publicKey": "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs",
+            "shortId": "b725584749527b07"
           }
         },
         "tag": "vetma-node-013 | Сервер 013"
@@ -430,11 +427,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "2.27.27.33",
+              "address": "195.206.235.232",
               "port": 443,
               "users": [
                 {
-                  "id": "43948542-5c01-4fc3-bf42-e339e9ca3fbe",
+                  "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
                   "encryption": "none"
                 }
               ]
@@ -442,18 +439,13 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "tcp",
           "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "mode": "auto",
-            "host": "pimg.mycdn.me"
-          },
           "realitySettings": {
-            "serverName": "pimg.mycdn.me",
-            "fingerprint": "random",
-            "publicKey": "B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E",
-            "shortId": ""
+            "serverName": "5d0319t.nl7.h1clayd.click",
+            "fingerprint": "firefox",
+            "publicKey": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+            "shortId": "361d0dd59c70516f"
           }
         },
         "tag": "vetma-node-014 | Сервер 014"
@@ -463,31 +455,26 @@
         "settings": {
           "vnext": [
             {
-              "address": "ru1.meowcat.me",
+              "address": "130.12.242.106",
               "port": 443,
               "users": [
                 {
-                  "id": "9a14a0b0-fe92-4d5e-aeb6-2367c8440207",
-                  "encryption": "none"
+                  "id": "bc058e69-0444-4c7b-98da-bd67f0b143da",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/3d1dff6cb6b2",
-            "mode": "auto",
-            "host": "ru1.meowcat.me"
-          },
-          "tlsSettings": {
-            "serverName": "ru1.meowcat.me",
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "deepl.com",
             "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
+            "publicKey": "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8",
+            "shortId": "15affa0af66dfc79"
           }
         },
         "tag": "vetma-node-015 | Сервер 015"
@@ -497,11 +484,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "135.126.21.141",
-              "port": 47443,
+              "address": "194.122.84.180",
+              "port": 443,
               "users": [
                 {
-                  "id": "976f82d9-0e6b-40ed-9c09-cafd06c4bc98",
+                  "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -513,216 +500,13 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "tg.mech-pro.online",
+            "serverName": "fr3.starmy.store",
             "fingerprint": "firefox",
-            "publicKey": "2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8",
-            "shortId": "73c41be2"
+            "publicKey": "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0",
+            "shortId": "ee91aef543760cea"
           }
         },
         "tag": "vetma-node-016 | Сервер 016"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "209.200.246.148",
-              "port": 443,
-              "users": [
-                {
-                  "id": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
-            "shortId": "f98843107912e782"
-          }
-        },
-        "tag": "vetma-node-017 | Сервер 017"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "8.220.198.29",
-              "port": 443,
-              "users": [
-                {
-                  "id": "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4",
-            "shortId": "ad9e6079"
-          }
-        },
-        "tag": "vetma-node-018 | Сервер 018"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "51.161.204.242",
-              "port": 443,
-              "users": [
-                {
-                  "id": "3c778768-d511-4221-8be3-3eba45640e9e",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24",
-            "shortId": "d432fe14bbdc17f6"
-          }
-        },
-        "tag": "vetma-node-019 | Сервер 019"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "82.118.16.189",
-              "port": 443,
-              "users": [
-                {
-                  "id": "29f178f7-f96f-46ba-8fc0-bbcd690ba788",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4",
-            "shortId": "1e9a49dd374c1191"
-          }
-        },
-        "tag": "vetma-node-020 | Сервер 020"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "82.118.16.187",
-              "port": 443,
-              "users": [
-                {
-                  "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-            "shortId": "cd6065902eea7a02"
-          }
-        },
-        "tag": "vetma-node-021 | Сервер 021"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.243.86.209",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "durov.sky-vault.top",
-            "fingerprint": "firefox",
-            "publicKey": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI",
-            "shortId": "3cbc3d737fb9c4af"
-          }
-        },
-        "tag": "vetma-node-022 | Сервер 022"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "144.31.171.20",
-              "port": 443,
-              "users": [
-                {
-                  "id": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "grpcSettings": {
-            "serviceName": ""
-          },
-          "tlsSettings": {
-            "serverName": "pl2.omgcloud.ru",
-            "fingerprint": "firefox"
-          }
-        },
-        "tag": "vetma-node-023 | Сервер 023"
       },
       {
         "protocol": "vless",
@@ -746,12 +530,12 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "mother-earth.fyi",
-            "fingerprint": "safari",
+            "fingerprint": "firefox",
             "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
             "shortId": ""
           }
         },
-        "tag": "vetma-node-024 | Сервер 024"
+        "tag": "vetma-node-017 | Сервер 017"
       },
       {
         "protocol": "vless",
@@ -780,42 +564,10 @@
           },
           "tlsSettings": {
             "serverName": "dkfsoyk9ju2as.cloudfront.net",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1"
-            ]
+            "fingerprint": "firefox"
           }
         },
-        "tag": "vetma-node-025 | Сервер 025"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "167.17.64.176",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "firefox",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5"
-          }
-        },
-        "tag": "vetma-node-026 | Сервер 026"
+        "tag": "vetma-node-018 | Сервер 018"
       },
       {
         "protocol": "vless",
@@ -844,18 +596,18 @@
             "shortId": "aac3e885ab704d81"
           }
         },
-        "tag": "vetma-node-027 | Сервер 027"
+        "tag": "vetma-node-019 | Сервер 019"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "5.34.177.164",
+              "address": "47.84.226.221",
               "port": 443,
               "users": [
                 {
-                  "id": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+                  "id": "49b91402-f8e3-4390-9d7b-b7eddc2684a4",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -867,13 +619,13 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "gateway.icloud.com",
-            "fingerprint": "firefox",
-            "publicKey": "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA",
-            "shortId": "b2efed6d157e7bb0"
+            "serverName": "www.samsung.com",
+            "fingerprint": "random",
+            "publicKey": "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo",
+            "shortId": "e1c483f9d4437d42"
           }
         },
-        "tag": "vetma-node-028 | Сервер 028"
+        "tag": "vetma-node-020 | Сервер 020"
       },
       {
         "protocol": "vless",
@@ -905,7 +657,39 @@
             "fingerprint": "firefox"
           }
         },
-        "tag": "vetma-node-029 | Сервер 029"
+        "tag": "vetma-node-021 | Сервер 021"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cloudzy.tvbs747.eu.cc",
+              "port": 443,
+              "users": [
+                {
+                  "id": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/vless",
+            "headers": {
+              "Host": "cloudzy.tvbs747.eu.cc"
+            }
+          },
+          "tlsSettings": {
+            "serverName": "cloudzy.tvbs747.eu.cc",
+            "fingerprint": "firefox"
+          }
+        },
+        "tag": "vetma-node-022 | Сервер 022"
       },
       {
         "protocol": "vless",
@@ -934,7 +718,7 @@
             "shortId": "05f4f85fdc6c1379"
           }
         },
-        "tag": "vetma-node-030 | Сервер 030"
+        "tag": "vetma-node-023 | Сервер 023"
       },
       {
         "protocol": "vless",
@@ -962,18 +746,172 @@
             "shortId": "6bdc8320"
           }
         },
-        "tag": "vetma-node-031 | Сервер 031"
+        "tag": "vetma-node-024 | Сервер 024"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "205.186.112.19",
+              "address": "13.140.74.242",
               "port": 443,
               "users": [
                 {
-                  "id": "f1a04d4c-56b3-4f93-a4ec-91a5039a48bd",
+                  "id": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/c54a815e676d9acc",
+            "headers": {
+              "Host": "xray-ikmqcro3-rapid-river-6.cloady.io"
+            }
+          },
+          "tlsSettings": {
+            "serverName": "xray-ikmqcro3-rapid-river-6.cloady.io",
+            "fingerprint": "firefox"
+          }
+        },
+        "tag": "vetma-node-025 | Сервер 025"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "196.242.3.9",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "c12d96t.es7.h1clayd.click",
+            "fingerprint": "firefox",
+            "publicKey": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+            "shortId": "81aa48dc17a132ee"
+          }
+        },
+        "tag": "vetma-node-026 | Сервер 026"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.207.7.181",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/26248d10d830?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
+            "mode": "auto"
+          },
+          "realitySettings": {
+            "serverName": "se2.setlocation.top",
+            "fingerprint": "ios",
+            "publicKey": "lya2dqMRkfYPsewu8xXFBIa9t8bbAcOKbHOcvZekpVw",
+            "shortId": "8d26268c8aae812c",
+            "spiderX": "/"
+          }
+        },
+        "tag": "vetma-node-027 | Сервер 027"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "74bd2fx.se5.hopnode.icu",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/4976cd8bf3f6",
+            "mode": "auto"
+          },
+          "realitySettings": {
+            "serverName": "74bd2fx.se5.hopnode.icu",
+            "fingerprint": "firefox",
+            "publicKey": "oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ",
+            "shortId": "8c2e0bea91576b8a",
+            "spiderX": "/"
+          }
+        },
+        "tag": "vetma-node-028 | Сервер 028"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "6d0d3ct.se5.h1clayd.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "6d0d3ct.se5.h1clayd.shop",
+            "fingerprint": "firefox",
+            "publicKey": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+            "shortId": "5d790b096b251cd7"
+          }
+        },
+        "tag": "vetma-node-029 | Сервер 029"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "82.118.16.187",
+              "port": 443,
+              "users": [
+                {
+                  "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -985,10 +923,72 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.amazon.com",
+            "serverName": "www.cloudflare.com",
             "fingerprint": "firefox",
-            "publicKey": "cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY",
-            "shortId": "cce23a6bce3bc925"
+            "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
+            "shortId": "cd6065902eea7a02"
+          }
+        },
+        "tag": "vetma-node-030 | Сервер 030"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "82.118.16.189",
+              "port": 443,
+              "users": [
+                {
+                  "id": "29f178f7-f96f-46ba-8fc0-bbcd690ba788",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4",
+            "shortId": "1e9a49dd374c1191"
+          }
+        },
+        "tag": "vetma-node-031 | Сервер 031"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "2.27.27.33",
+              "port": 443,
+              "users": [
+                {
+                  "id": "43948542-5c01-4fc3-bf42-e339e9ca3fbe",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "mode": "auto",
+            "host": "pimg.mycdn.me"
+          },
+          "realitySettings": {
+            "serverName": "pimg.mycdn.me",
+            "fingerprint": "random",
+            "publicKey": "B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E",
+            "shortId": ""
           }
         },
         "tag": "vetma-node-032 | Сервер 032"
@@ -1027,11 +1027,70 @@
         "settings": {
           "vnext": [
             {
-              "address": "8.210.92.38",
+              "address": "132.243.167.204",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "grpcSettings": {
+            "serviceName": "api"
+          },
+          "realitySettings": {
+            "serverName": "chatgpt.com",
+            "fingerprint": "firefox",
+            "publicKey": "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks",
+            "shortId": ""
+          }
+        },
+        "tag": "vetma-node-034 | Сервер 034"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "185.224.210.89",
               "port": 443,
               "users": [
                 {
-                  "id": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
+                  "id": "9f8eb995-e392-41e8-94c4-ba8d84c96030",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "google.com",
+            "fingerprint": "firefox",
+            "publicKey": "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg",
+            "shortId": "31"
+          }
+        },
+        "tag": "vetma-node-035 | Сервер 035"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "82.118.22.161",
+              "port": 443,
+              "users": [
+                {
+                  "id": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -1043,13 +1102,42 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ebay.com",
-            "fingerprint": "firefox",
-            "publicKey": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
-            "shortId": "d78318845237d9a9"
+            "serverName": "www.cloudflare.com",
+            "fingerprint": "edge",
+            "publicKey": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+            "shortId": "fa3ea655619a3e78"
           }
         },
-        "tag": "vetma-node-034 | Сервер 034"
+        "tag": "vetma-node-036 | Сервер 036"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "144.31.171.20",
+              "port": 443,
+              "users": [
+                {
+                  "id": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "grpcSettings": {
+            "serviceName": ""
+          },
+          "tlsSettings": {
+            "serverName": "pl2.omgcloud.ru",
+            "fingerprint": "firefox"
+          }
+        },
+        "tag": "vetma-node-037 | Сервер 037"
       },
       {
         "protocol": "vless",
@@ -1078,50 +1166,20 @@
             "shortId": "0bf55f64"
           }
         },
-        "tag": "vetma-node-035 | Сервер 035"
+        "tag": "vetma-node-038 | Сервер 038"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "132.243.167.204",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "96c05d38-f509-4968-8970-4a11918983ec",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "grpcSettings": {
-            "serviceName": "api"
-          },
-          "realitySettings": {
-            "serverName": "chatgpt.com",
-            "fingerprint": "firefox",
-            "publicKey": "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks",
-            "shortId": ""
-          }
-        },
-        "tag": "vetma-node-036 | Сервер 036"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.224.210.89",
+              "address": "8.210.92.38",
               "port": 443,
               "users": [
                 {
-                  "id": "9f8eb995-e392-41e8-94c4-ba8d84c96030",
-                  "encryption": "none"
+                  "id": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -1131,71 +1189,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "google.com",
+            "serverName": "www.ebay.com",
             "fingerprint": "firefox",
-            "publicKey": "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg",
-            "shortId": "31"
-          }
-        },
-        "tag": "vetma-node-037 | Сервер 037"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.17.210.74",
-              "port": 443,
-              "users": [
-                {
-                  "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/tyxyws",
-            "headers": {
-              "Host": "jp3.yohototo.top"
-            }
-          },
-          "tlsSettings": {
-            "serverName": "jp3.yohototo.top",
-            "fingerprint": "firefox"
-          }
-        },
-        "tag": "vetma-node-038 | Сервер 038"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "104.16.183.101",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8344360f-0349-4784-a19f-33fd92e89389",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "grpcSettings": {
-            "serviceName": "v3-direct"
-          },
-          "tlsSettings": {
-            "serverName": "sync.2ml.bid",
-            "fingerprint": "safari"
+            "publicKey": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
+            "shortId": "d78318845237d9a9"
           }
         },
         "tag": "vetma-node-039 | Сервер 039"
@@ -1205,29 +1202,26 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.97.1",
+              "address": "94.228.169.99",
               "port": 443,
               "users": [
                 {
-                  "id": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
-                  "encryption": "none"
+                  "id": "0e9f8f09-0750-4d49-ad76-715d8efc6682",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/cdnws",
-            "headers": {
-              "Host": "orc.a56.me"
-            }
-          },
-          "tlsSettings": {
-            "serverName": "orc.a56.me",
-            "fingerprint": "firefox"
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng",
+            "shortId": "70e62276c8cbe1e4"
           }
         },
         "tag": "vetma-node-040 | Сервер 040"
@@ -1269,6 +1263,67 @@
         "settings": {
           "vnext": [
             {
+              "address": "104.16.183.101",
+              "port": 443,
+              "users": [
+                {
+                  "id": "8344360f-0349-4784-a19f-33fd92e89389",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "grpcSettings": {
+            "serviceName": "v3-direct"
+          },
+          "tlsSettings": {
+            "serverName": "sync.2ml.bid",
+            "fingerprint": "safari"
+          }
+        },
+        "tag": "vetma-node-042 | Сервер 042"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.114.97.1",
+              "port": 443,
+              "users": [
+                {
+                  "id": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/cdnws",
+            "headers": {
+              "Host": "orc.a56.me"
+            }
+          },
+          "tlsSettings": {
+            "serverName": "orc.a56.me",
+            "fingerprint": "firefox"
+          }
+        },
+        "tag": "vetma-node-043 | Сервер 043"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "82.39.171.12",
               "port": 443,
               "users": [
@@ -1291,60 +1346,6 @@
             "shortId": "c39cc7310a"
           }
         },
-        "tag": "vetma-node-042 | Сервер 042"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.105.222.157",
-              "port": 1270,
-              "users": [
-                {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xmfhlpy.com",
-            "fingerprint": "chrome"
-          }
-        },
-        "tag": "vetma-node-043 | Сервер 043"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "91.134.35.72",
-              "port": 1270,
-              "users": [
-                {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xmfhlpy.com",
-            "fingerprint": "chrome"
-          }
-        },
         "tag": "vetma-node-044 | Сервер 044"
       },
       {
@@ -1352,7 +1353,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "142.202.51.42",
+              "address": "193.108.117.61",
               "port": 1270,
               "users": [
                 {
@@ -1379,7 +1380,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "46.105.222.156",
+              "address": "209.38.42.238",
               "port": 1270,
               "users": [
                 {
@@ -1406,7 +1407,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "154.47.19.225",
+              "address": "172.99.189.239",
               "port": 1270,
               "users": [
                 {
@@ -1433,7 +1434,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "79.137.99.183",
+              "address": "23.162.152.127",
               "port": 1270,
               "users": [
                 {
@@ -1460,7 +1461,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "138.199.55.230",
+              "address": "46.105.222.156",
               "port": 1270,
               "users": [
                 {
@@ -1487,7 +1488,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.166.81.135",
+              "address": "79.137.99.183",
               "port": 1270,
               "users": [
                 {
@@ -1541,7 +1542,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "62.93.166.184",
+              "address": "188.166.81.135",
               "port": 1270,
               "users": [
                 {
@@ -1568,7 +1569,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "209.38.42.238",
+              "address": "149.7.16.228",
               "port": 1270,
               "users": [
                 {
@@ -1595,7 +1596,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "149.7.16.228",
+              "address": "91.134.35.72",
               "port": 1270,
               "users": [
                 {
@@ -1622,7 +1623,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.91.100.16",
+              "address": "46.105.222.157",
               "port": 1270,
               "users": [
                 {
@@ -1649,7 +1650,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.111.38.246",
+              "address": "138.199.55.230",
               "port": 1270,
               "users": [
                 {
@@ -1676,7 +1677,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.64.138.135",
+              "address": "62.93.166.184",
               "port": 1270,
               "users": [
                 {
@@ -1703,7 +1704,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.128.66.212",
+              "address": "142.202.51.42",
               "port": 1270,
               "users": [
                 {
@@ -1730,7 +1731,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.22.17.64",
+              "address": "172.111.36.123",
               "port": 1270,
               "users": [
                 {
@@ -1757,7 +1758,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.111.36.123",
+              "address": "38.22.17.251",
               "port": 1270,
               "users": [
                 {
@@ -1784,7 +1785,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.111.36.253",
+              "address": "38.128.66.241",
               "port": 1270,
               "users": [
                 {
@@ -1811,7 +1812,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.91.107.57",
+              "address": "154.47.19.225",
               "port": 1270,
               "users": [
                 {
@@ -1838,7 +1839,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.128.66.241",
+              "address": "38.64.138.135",
               "port": 1270,
               "users": [
                 {
@@ -1865,7 +1866,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "169.197.142.68",
+              "address": "172.111.36.253",
               "port": 1270,
               "users": [
                 {
@@ -1892,7 +1893,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "38.107.226.5",
+              "address": "38.22.17.64",
               "port": 1270,
               "users": [
                 {
@@ -1919,7 +1920,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "103.88.232.55",
+              "address": "172.111.38.246",
               "port": 1270,
               "users": [
                 {
@@ -1946,7 +1947,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "103.14.27.207",
+              "address": "38.107.226.5",
               "port": 1270,
               "users": [
                 {
@@ -1967,6 +1968,168 @@
           }
         },
         "tag": "vetma-node-067 | Сервер 067"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "38.91.100.16",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "vetma-node-068 | Сервер 068"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "38.91.107.57",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "vetma-node-069 | Сервер 069"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "38.128.66.212",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "vetma-node-070 | Сервер 070"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "169.197.142.68",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "vetma-node-071 | Сервер 071"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "103.88.232.55",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "vetma-node-072 | Сервер 072"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "103.14.27.207",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "fingerprint": "chrome"
+          }
+        },
+        "tag": "vetma-node-073 | Сервер 073"
       },
       {
         "tag": "direct",
