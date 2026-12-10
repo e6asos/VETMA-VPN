@@ -3,12 +3,12 @@
     "name": "⚪ VETMA | АВТО БС",
     "generator": "VETMA VPN • upstream Igareck",
     "notes": [
-      "31 white-list candidate nodes",
+      "26 white-list candidate nodes",
       "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-10 08:34 Moscow"
+    "source_datetime": "2026-12-10 11:15 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -451,10 +451,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "games.tumbler.help",
-          "fingerprint": "android",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "android"
         }
       }
     },
@@ -489,10 +486,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "games.tumbler.help",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "edge"
         }
       }
     },
@@ -527,10 +521,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "games.tumbler.help",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "firefox"
         }
       }
     },
@@ -565,10 +556,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "games.tumbler.help",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "ios"
         }
       }
     },
@@ -603,10 +591,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "games.tumbler.help",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "safari"
         }
       }
     },
@@ -616,11 +601,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "200.169.185.26",
+            "address": "95.129.232.184",
             "port": 443,
             "users": [
               {
-                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
+                "id": "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a",
                 "encryption": "none"
               }
             ]
@@ -628,20 +613,25 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/static/chunk/e18c6d35",
-          "host": "games.tumbler.help",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da",
+          "headers": {
+            "Host": "global.prem-ai.shop"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "games.tumbler.help",
-          "fingerprint": "android"
+          "serverName": "global.prem-ai.shop",
+          "fingerprint": "android",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -651,11 +641,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "200.169.185.26",
+            "address": "95.129.232.184",
             "port": 443,
             "users": [
               {
-                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
+                "id": "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a",
                 "encryption": "none"
               }
             ]
@@ -663,20 +653,25 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/static/chunk/e18c6d35",
-          "host": "games.tumbler.help",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da",
+          "headers": {
+            "Host": "global.prem-ai.shop"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "games.tumbler.help",
-          "fingerprint": "edge"
+          "serverName": "global.prem-ai.shop",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -686,11 +681,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "200.169.185.26",
+            "address": "95.129.232.184",
             "port": 443,
             "users": [
               {
-                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
+                "id": "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a",
                 "encryption": "none"
               }
             ]
@@ -698,20 +693,25 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/static/chunk/e18c6d35",
-          "host": "games.tumbler.help",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da",
+          "headers": {
+            "Host": "global.prem-ai.shop"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "games.tumbler.help",
-          "fingerprint": "firefox"
+          "serverName": "global.prem-ai.shop",
+          "fingerprint": "ios",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -721,11 +721,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "200.169.185.26",
+            "address": "95.129.232.184",
             "port": 443,
             "users": [
               {
-                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
+                "id": "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a",
                 "encryption": "none"
               }
             ]
@@ -733,20 +733,25 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/static/chunk/e18c6d35",
-          "host": "games.tumbler.help",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da",
+          "headers": {
+            "Host": "global.prem-ai.shop"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "games.tumbler.help",
-          "fingerprint": "ios"
+          "serverName": "global.prem-ai.shop",
+          "fingerprint": "qq",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -756,6 +761,46 @@
       "settings": {
         "vnext": [
           {
+            "address": "95.129.232.184",
+            "port": 443,
+            "users": [
+              {
+                "id": "46d1702a-2058-4fc7-a6a3-6e7f2a3d4b5a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da",
+          "headers": {
+            "Host": "global.prem-ai.shop"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "global.prem-ai.shop",
+          "fingerprint": "safari",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 011",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "200.169.185.26",
             "port": 443,
             "users": [
@@ -781,42 +826,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "games.tumbler.help",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 011",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "89.23.113.182",
-            "port": 443,
-            "users": [
-              {
-                "id": "fbb8e3f9-2a7d-4cdc-9783-fc82f0c36ada",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "health.v3.health",
-          "multiMode": false
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "netherlands.avara.fit",
-          "fingerprint": "chrome",
-          "publicKey": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -826,11 +839,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "89.23.113.182",
-            "port": 443,
+            "address": "72.56.237.246",
+            "port": 9470,
             "users": [
               {
-                "id": "fbb8e3f9-2a7d-4cdc-9783-fc82f0c36ada",
+                "id": "775ef7cb-3935-477e-b0bc-fca594655d9e",
                 "encryption": "none"
               }
             ]
@@ -844,14 +857,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "health.v3.health",
+          "serviceName": "grpc",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "netherlands.avara.fit",
-          "fingerprint": "edge",
-          "publicKey": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "photos.dotameridian.com",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -861,11 +876,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "89.23.113.182",
-            "port": 443,
+            "address": "72.56.237.246",
+            "port": 9470,
             "users": [
               {
-                "id": "fbb8e3f9-2a7d-4cdc-9783-fc82f0c36ada",
+                "id": "775ef7cb-3935-477e-b0bc-fca594655d9e",
                 "encryption": "none"
               }
             ]
@@ -879,14 +894,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "health.v3.health",
+          "serviceName": "grpc",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "netherlands.avara.fit",
-          "fingerprint": "firefox",
-          "publicKey": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "photos.dotameridian.com",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -896,11 +913,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "89.23.113.182",
-            "port": 443,
+            "address": "72.56.237.246",
+            "port": 9470,
             "users": [
               {
-                "id": "fbb8e3f9-2a7d-4cdc-9783-fc82f0c36ada",
+                "id": "775ef7cb-3935-477e-b0bc-fca594655d9e",
                 "encryption": "none"
               }
             ]
@@ -914,14 +931,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "health.v3.health",
+          "serviceName": "grpc",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "netherlands.avara.fit",
-          "fingerprint": "qq",
-          "publicKey": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "photos.dotameridian.com",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -931,11 +950,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "89.23.113.182",
-            "port": 443,
+            "address": "72.56.237.246",
+            "port": 9470,
             "users": [
               {
-                "id": "fbb8e3f9-2a7d-4cdc-9783-fc82f0c36ada",
+                "id": "775ef7cb-3935-477e-b0bc-fca594655d9e",
                 "encryption": "none"
               }
             ]
@@ -949,14 +968,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "health.v3.health",
+          "serviceName": "grpc",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "netherlands.avara.fit",
-          "fingerprint": "safari",
-          "publicKey": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "photos.dotameridian.com",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -966,11 +987,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
-            "port": 443,
+            "address": "72.56.237.246",
+            "port": 9470,
             "users": [
               {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "id": "775ef7cb-3935-477e-b0bc-fca594655d9e",
                 "encryption": "none"
               }
             ]
@@ -978,22 +999,22 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "chrome"
+          "serverName": "photos.dotameridian.com",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1003,11 +1024,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
+            "address": "200.169.185.26",
             "port": 443,
             "users": [
               {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
                 "encryption": "none"
               }
             ]
@@ -1015,22 +1036,23 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
+        "xhttpSettings": {
+          "path": "/static/chunk/e18c6d35",
+          "host": "games.tumbler.help",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "edge"
+          "serverName": "games.tumbler.help",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1040,11 +1062,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
+            "address": "200.169.185.26",
             "port": 443,
             "users": [
               {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
                 "encryption": "none"
               }
             ]
@@ -1052,22 +1074,23 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
+        "xhttpSettings": {
+          "path": "/static/chunk/e18c6d35",
+          "host": "games.tumbler.help",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "firefox"
+          "serverName": "games.tumbler.help",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1077,11 +1100,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
+            "address": "200.169.185.26",
             "port": 443,
             "users": [
               {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
                 "encryption": "none"
               }
             ]
@@ -1089,22 +1112,23 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
+        "xhttpSettings": {
+          "path": "/static/chunk/e18c6d35",
+          "host": "games.tumbler.help",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "ios"
+          "serverName": "games.tumbler.help",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1114,11 +1138,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "95.129.236.149",
+            "address": "200.169.185.26",
             "port": 443,
             "users": [
               {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "id": "db8494dd-389e-4bda-985a-14f79ccabe79",
                 "encryption": "none"
               }
             ]
@@ -1126,22 +1150,23 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
+        "xhttpSettings": {
+          "path": "/static/chunk/e18c6d35",
+          "host": "games.tumbler.help",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "qq"
+          "serverName": "games.tumbler.help",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1178,7 +1203,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "d.nehtar.ru",
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -1188,36 +1213,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.151.64",
-            "port": 5443,
+            "address": "95.129.236.149",
+            "port": 443,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "android",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "edge"
         }
       }
     },
@@ -1227,36 +1250,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.151.64",
-            "port": 5443,
+            "address": "95.129.236.149",
+            "port": 443,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "chrome",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -1266,36 +1287,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.151.64",
-            "port": 5443,
+            "address": "95.129.236.149",
+            "port": 443,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "firefox",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "ios"
         }
       }
     },
@@ -1305,36 +1324,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.151.64",
-            "port": 5443,
+            "address": "95.129.236.149",
+            "port": 443,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "ios",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "qq"
         }
       }
     },
@@ -1344,231 +1361,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.87.151.64",
-            "port": 9443,
+            "address": "95.129.236.149",
+            "port": 443,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "chrome",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 027",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.87.151.64",
-            "port": 9443,
-            "users": [
-              {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "edge",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 028",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.87.151.64",
-            "port": 9443,
-            "users": [
-              {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "firefox",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 029",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.87.151.64",
-            "port": 9443,
-            "users": [
-              {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "ios",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 030",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.87.151.64",
-            "port": 9443,
-            "users": [
-              {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "safari",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 031",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "194.87.151.64",
-            "port": 5443,
-            "users": [
-              {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "safari",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "safari"
         }
       }
     },
