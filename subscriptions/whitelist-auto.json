@@ -3,12 +3,12 @@
     "name": "⚪ VETMA | АВТО БС",
     "generator": "VETMA VPN • upstream Igareck",
     "notes": [
-      "50 white-list candidate nodes",
+      "28 white-list candidate nodes",
       "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-18 05:06 Moscow"
+    "source_datetime": "2026-12-18 07:58 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -69,7 +69,7 @@
           "domain:local",
           "domain:lan",
           "regexp:^[^.]+$",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -127,7 +127,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -149,7 +149,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -171,7 +171,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -193,7 +193,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -215,7 +215,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -237,7 +237,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -259,7 +259,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -281,7 +281,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -303,7 +303,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -325,7 +325,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -347,7 +347,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -369,7 +369,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:entry17.hagrid-connected.com",
+          "full:service.13sub.top",
           "full:slimelk.com"
         ],
         "skipFallback": true,
@@ -452,11 +452,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
+            "address": "service.13sub.top",
+            "port": 2053,
             "users": [
               {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
+                "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -476,14 +476,12 @@
             "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.ozon.ru",
           "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+          "publicKey": "Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ",
+          "shortId": "a552d938ab06951e"
         }
       }
     },
@@ -493,11 +491,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
+            "address": "service.13sub.top",
+            "port": 2053,
             "users": [
               {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
+                "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -517,14 +515,12 @@
             "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.ozon.ru",
+          "fingerprint": "firefox",
+          "publicKey": "Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ",
+          "shortId": "a552d938ab06951e"
         }
       }
     },
@@ -534,11 +530,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
+            "address": "service.13sub.top",
+            "port": 2053,
             "users": [
               {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
+                "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -558,14 +554,12 @@
             "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.ozon.ru",
+          "fingerprint": "qq",
+          "publicKey": "Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ",
+          "shortId": "a552d938ab06951e"
         }
       }
     },
@@ -575,11 +569,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
+            "address": "service.13sub.top",
+            "port": 2053,
             "users": [
               {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
+                "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -599,14 +593,12 @@
             "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.ozon.ru",
+          "fingerprint": "safari",
+          "publicKey": "Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ",
+          "shortId": "a552d938ab06951e"
         }
       }
     },
@@ -680,11 +672,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "android",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
+          "fingerprint": "edge"
         }
       }
     },
@@ -758,11 +746,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "ios",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
+          "fingerprint": "firefox"
         }
       }
     },
@@ -836,352 +820,12 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "safari",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 008",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 009",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 010",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
           "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": "⚪ VETMA | БС | Узел 011",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 012",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto",
-          "extra": {
-            "xmux": {
-              "cMaxReuseTimes": "64-128",
-              "maxConcurrency": "16-32",
-              "maxConnections": 0
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "edge",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 013",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto",
-          "extra": {
-            "xmux": {
-              "cMaxReuseTimes": "64-128",
-              "maxConcurrency": "16-32",
-              "maxConnections": 0
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "ios",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 014",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto",
-          "extra": {
-            "xmux": {
-              "cMaxReuseTimes": "64-128",
-              "maxConcurrency": "16-32",
-              "maxConnections": 0
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "android",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 015",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto",
-          "extra": {
-            "xmux": {
-              "cMaxReuseTimes": "64-128",
-              "maxConcurrency": "16-32",
-              "maxConnections": 0
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "safari",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 016",
+      "tag": "⚪ VETMA | БС | Узел 008",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1250,7 +894,411 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "qq",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 009",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 010",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 011",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 012",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.86.145.118",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "host": "",
+            "path": "",
+            "mode": "",
+            "headers": null,
+            "xPaddingBytes": "100-1000",
+            "xPaddingObfsMode": false,
+            "xPaddingKey": "",
+            "xPaddingHeader": "",
+            "xPaddingPlacement": "",
+            "xPaddingMethod": "",
+            "uplinkHTTPMethod": "",
+            "sessionIDPlacement": "",
+            "sessionIDKey": "",
+            "sessionIDTable": "",
+            "sessionIDLength": "0",
+            "seqPlacement": "",
+            "seqKey": "",
+            "uplinkDataPlacement": "",
+            "uplinkDataKey": "",
+            "uplinkChunkSize": "0",
+            "noGRPCHeader": false,
+            "noSSEHeader": false,
+            "scMaxEachPostBytes": "1000000",
+            "scMinPostsIntervalMs": "30",
+            "scMaxBufferedPosts": 0,
+            "scStreamUpServerSecs": "0",
+            "serverMaxHeaderBytes": 0,
+            "xmux": {
+              "maxConcurrency": "16-32",
+              "maxConnections": "0",
+              "cMaxReuseTimes": "64-128",
+              "hMaxRequestTimes": "0",
+              "hMaxReusableSecs": "0",
+              "hKeepAlivePeriod": 0
+            },
+            "downloadSettings": null,
+            "extra": null
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 013",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.86.145.118",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "host": "",
+            "path": "",
+            "mode": "",
+            "headers": null,
+            "xPaddingBytes": "100-1000",
+            "xPaddingObfsMode": false,
+            "xPaddingKey": "",
+            "xPaddingHeader": "",
+            "xPaddingPlacement": "",
+            "xPaddingMethod": "",
+            "uplinkHTTPMethod": "",
+            "sessionIDPlacement": "",
+            "sessionIDKey": "",
+            "sessionIDTable": "",
+            "sessionIDLength": "0",
+            "seqPlacement": "",
+            "seqKey": "",
+            "uplinkDataPlacement": "",
+            "uplinkDataKey": "",
+            "uplinkChunkSize": "0",
+            "noGRPCHeader": false,
+            "noSSEHeader": false,
+            "scMaxEachPostBytes": "1000000",
+            "scMinPostsIntervalMs": "30",
+            "scMaxBufferedPosts": 0,
+            "scStreamUpServerSecs": "0",
+            "serverMaxHeaderBytes": 0,
+            "xmux": {
+              "maxConcurrency": "16-32",
+              "maxConnections": "0",
+              "cMaxReuseTimes": "64-128",
+              "hMaxRequestTimes": "0",
+              "hMaxReusableSecs": "0",
+              "hKeepAlivePeriod": 0
+            },
+            "downloadSettings": null,
+            "extra": null
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "ios",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 014",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "64-128",
+              "maxConcurrency": "16-32",
+              "maxConnections": 0
+            },
+            "xPaddingBytes": "100-1000",
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 015",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "64-128",
+              "maxConcurrency": "16-32",
+              "maxConnections": 0
+            },
+            "xPaddingBytes": "100-1000",
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 016",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "64-128",
+              "maxConcurrency": "16-32",
+              "maxConnections": 0
+            },
+            "xPaddingBytes": "100-1000",
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "ios",
           "alpn": [
             "http/1.1",
             "h2"
@@ -1264,11 +1312,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.177.111.156",
+            "address": "185.86.145.118",
             "port": 443,
             "users": [
               {
-                "id": "9fd5cf47-0205-47ea-944c-38194b0a5db4",
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
                 "encryption": "none"
               }
             ]
@@ -1276,24 +1324,62 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/events/91b3d224a202/",
-          "headers": {
-            "Host": "31.177.111.156"
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "host": "",
+            "path": "",
+            "mode": "",
+            "headers": null,
+            "xPaddingBytes": "100-1000",
+            "xPaddingObfsMode": false,
+            "xPaddingKey": "",
+            "xPaddingHeader": "",
+            "xPaddingPlacement": "",
+            "xPaddingMethod": "",
+            "uplinkHTTPMethod": "",
+            "sessionIDPlacement": "",
+            "sessionIDKey": "",
+            "sessionIDTable": "",
+            "sessionIDLength": "0",
+            "seqPlacement": "",
+            "seqKey": "",
+            "uplinkDataPlacement": "",
+            "uplinkDataKey": "",
+            "uplinkChunkSize": "0",
+            "noGRPCHeader": false,
+            "noSSEHeader": false,
+            "scMaxEachPostBytes": "1000000",
+            "scMinPostsIntervalMs": "30",
+            "scMaxBufferedPosts": 0,
+            "scStreamUpServerSecs": "0",
+            "serverMaxHeaderBytes": 0,
+            "xmux": {
+              "maxConcurrency": "16-32",
+              "maxConnections": "0",
+              "cMaxReuseTimes": "64-128",
+              "hMaxRequestTimes": "0",
+              "hMaxReusableSecs": "0",
+              "hKeepAlivePeriod": 0
+            },
+            "downloadSettings": null,
+            "extra": null
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "31.177.111.156",
-          "fingerprint": "ios",
+          "serverName": "dearsail.com",
+          "fingerprint": "edge",
           "alpn": [
-            "http/1.1"
+            "http/1.1",
+            "h2"
           ]
         }
       }
@@ -1304,11 +1390,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.177.111.156",
+            "address": "185.86.145.118",
             "port": 443,
             "users": [
               {
-                "id": "9fd5cf47-0205-47ea-944c-38194b0a5db4",
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
                 "encryption": "none"
               }
             ]
@@ -1316,24 +1402,62 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/events/91b3d224a202/",
-          "headers": {
-            "Host": "31.177.111.156"
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "host": "",
+            "path": "",
+            "mode": "",
+            "headers": null,
+            "xPaddingBytes": "100-1000",
+            "xPaddingObfsMode": false,
+            "xPaddingKey": "",
+            "xPaddingHeader": "",
+            "xPaddingPlacement": "",
+            "xPaddingMethod": "",
+            "uplinkHTTPMethod": "",
+            "sessionIDPlacement": "",
+            "sessionIDKey": "",
+            "sessionIDTable": "",
+            "sessionIDLength": "0",
+            "seqPlacement": "",
+            "seqKey": "",
+            "uplinkDataPlacement": "",
+            "uplinkDataKey": "",
+            "uplinkChunkSize": "0",
+            "noGRPCHeader": false,
+            "noSSEHeader": false,
+            "scMaxEachPostBytes": "1000000",
+            "scMinPostsIntervalMs": "30",
+            "scMaxBufferedPosts": 0,
+            "scStreamUpServerSecs": "0",
+            "serverMaxHeaderBytes": 0,
+            "xmux": {
+              "maxConcurrency": "16-32",
+              "maxConnections": "0",
+              "cMaxReuseTimes": "64-128",
+              "hMaxRequestTimes": "0",
+              "hMaxReusableSecs": "0",
+              "hKeepAlivePeriod": 0
+            },
+            "downloadSettings": null,
+            "extra": null
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "31.177.111.156",
-          "fingerprint": "android",
+          "serverName": "dearsail.com",
+          "fingerprint": "safari",
           "alpn": [
-            "http/1.1"
+            "http/1.1",
+            "h2"
           ]
         }
       }
@@ -1344,11 +1468,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.177.111.156",
+            "address": "slimelk.com",
             "port": 443,
             "users": [
               {
-                "id": "9fd5cf47-0205-47ea-944c-38194b0a5db4",
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
                 "encryption": "none"
               }
             ]
@@ -1356,24 +1480,33 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/events/91b3d224a202/",
-          "headers": {
-            "Host": "31.177.111.156"
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "64-128",
+              "maxConcurrency": "16-32",
+              "maxConnections": 0
+            },
+            "xPaddingBytes": "100-1000",
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "31.177.111.156",
-          "fingerprint": "firefox",
+          "serverName": "dearsail.com",
+          "fingerprint": "safari",
           "alpn": [
-            "http/1.1"
+            "http/1.1",
+            "h2"
           ]
         }
       }
@@ -1384,11 +1517,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.177.111.156",
+            "address": "slimelk.com",
             "port": 443,
             "users": [
               {
-                "id": "9fd5cf47-0205-47ea-944c-38194b0a5db4",
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
                 "encryption": "none"
               }
             ]
@@ -1396,25 +1529,20 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/static/events/91b3d224a202/",
-          "headers": {
-            "Host": "31.177.111.156"
-          }
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "31.177.111.156",
-          "fingerprint": "qq",
-          "alpn": [
-            "http/1.1"
-          ]
+          "serverName": "dearsail.com",
+          "fingerprint": "ios"
         }
       }
     },
@@ -1448,7 +1576,7 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "dl.google.com",
-          "fingerprint": "chrome",
+          "fingerprint": "qq",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
         }
@@ -1479,12 +1607,12 @@
         },
         "grpcSettings": {
           "serviceName": "grpc-tunnel",
-          "multiMode": false
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
           "serverName": "dl.google.com",
-          "fingerprint": "ios",
+          "fingerprint": "edge",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
         }
@@ -1520,7 +1648,7 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "dl.google.com",
-          "fingerprint": "chrome",
+          "fingerprint": "safari",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
         }
@@ -1551,12 +1679,12 @@
         },
         "grpcSettings": {
           "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
           "serverName": "dl.google.com",
-          "fingerprint": "firefox",
+          "fingerprint": "chrome",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
         }
@@ -1564,78 +1692,6 @@
     },
     {
       "tag": "⚪ VETMA | БС | Узел 025",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "176.108.243.97",
-            "port": 9881,
-            "users": [
-              {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "ios",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 026",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "176.108.243.97",
-            "port": 9881,
-            "users": [
-              {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "safari",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 027",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1671,7 +1727,7 @@
       }
     },
     {
-      "tag": "⚪ VETMA | БС | Узел 028",
+      "tag": "⚪ VETMA | БС | Узел 026",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1700,14 +1756,50 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "dl.google.com",
-          "fingerprint": "qq",
+          "fingerprint": "safari",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
         }
       }
     },
     {
-      "tag": "⚪ VETMA | БС | Узел 029",
+      "tag": "⚪ VETMA | БС | Узел 027",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "ios",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 028",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1739,798 +1831,6 @@
           "fingerprint": "qq",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 030",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 031",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 032",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 033",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 034",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 035",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 036",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 037",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 038",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 039",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "v9-eim.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "v9-eim.pages.dev",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 040",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "v9-eim.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "v9-eim.pages.dev",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 041",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "0c492b73-98de-4ad2-bbe9-eb25661d17ac",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?proxyip=proxyip.oracle.cmliussss.net",
-          "headers": {
-            "Host": "byyzz.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "byyzz.pages.dev",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 042",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "0c492b73-98de-4ad2-bbe9-eb25661d17ac",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?proxyip=proxyip.oracle.cmliussss.net",
-          "headers": {
-            "Host": "byyzz.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "byyzz.pages.dev",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 043",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "v9-eim.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "v9-eim.pages.dev",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 044",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "v9-eim.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "v9-eim.pages.dev",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 045",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "0c492b73-98de-4ad2-bbe9-eb25661d17ac",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?proxyip=proxyip.oracle.cmliussss.net",
-          "headers": {
-            "Host": "byyzz.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "byyzz.pages.dev",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 046",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "0c492b73-98de-4ad2-bbe9-eb25661d17ac",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?proxyip=proxyip.oracle.cmliussss.net",
-          "headers": {
-            "Host": "byyzz.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "byyzz.pages.dev",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 047",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 048",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2136-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 049",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "entry17.hagrid-connected.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "5ae2784f-faf8-2139-aadb-fce8f0a94f2a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry17.hagrid-connected.com",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 050",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.105.91.243",
-            "port": 443,
-            "users": [
-              {
-                "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "v9-eim.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "v9-eim.pages.dev"
         }
       }
     },
