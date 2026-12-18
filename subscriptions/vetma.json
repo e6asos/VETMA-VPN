@@ -2052,12 +2052,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -2118,8 +2118,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2176,8 +2175,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2198,8 +2196,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2220,8 +2217,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2242,8 +2238,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2264,8 +2259,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2286,8 +2280,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2308,8 +2301,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2330,8 +2322,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2352,8 +2343,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2374,8 +2364,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2396,8 +2385,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2418,8 +2406,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -2495,25 +2482,6 @@
       }
     ],
     "outbounds": [
-      {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
       {
         "tag": "direct",
         "protocol": "freedom",
@@ -2607,11 +2575,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "android"
           }
         }
       },
@@ -2685,7 +2649,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "chrome"
+            "fingerprint": "edge"
           }
         }
       },
@@ -2833,7 +2797,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "qq"
+            "fingerprint": "ios"
           }
         }
       },
@@ -2843,7 +2807,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -2865,49 +2829,24 @@
             "host": "dearsail.com",
             "mode": "auto",
             "extra": {
-              "host": "",
-              "path": "",
-              "mode": "",
-              "headers": null,
-              "xPaddingBytes": "100-1000",
-              "xPaddingObfsMode": false,
-              "xPaddingKey": "",
-              "xPaddingHeader": "",
-              "xPaddingPlacement": "",
-              "xPaddingMethod": "",
-              "uplinkHTTPMethod": "",
-              "sessionIDPlacement": "",
-              "sessionIDKey": "",
-              "sessionIDTable": "",
-              "sessionIDLength": "0",
-              "seqPlacement": "",
-              "seqKey": "",
-              "uplinkDataPlacement": "",
-              "uplinkDataKey": "",
-              "uplinkChunkSize": "0",
-              "noGRPCHeader": false,
-              "noSSEHeader": false,
-              "scMaxEachPostBytes": "1000000",
-              "scMinPostsIntervalMs": "30",
-              "scMaxBufferedPosts": 0,
-              "scStreamUpServerSecs": "0",
-              "serverMaxHeaderBytes": 0,
               "xmux": {
-                "maxConcurrency": "16-32",
-                "maxConnections": "0",
                 "cMaxReuseTimes": "64-128",
-                "hMaxRequestTimes": "0",
-                "hMaxReusableSecs": "0",
-                "hKeepAlivePeriod": 0
+                "maxConcurrency": "16-32",
+                "maxConnections": 0
               },
-              "downloadSettings": null,
-              "extra": null
+              "xPaddingBytes": "100-1000",
+              "scMaxEachPostBytes": 1000000,
+              "scMinPostsIntervalMs": 30
             }
           },
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari"
+            "fingerprint": "firefox",
+            "alpn": [
+              "http/1.1",
+              "h2"
+            ]
           }
         }
       },
@@ -2952,7 +2891,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "edge",
+            "fingerprint": "ios",
             "alpn": [
               "http/1.1",
               "h2"
@@ -3001,7 +2940,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios",
+            "fingerprint": "safari",
             "alpn": [
               "http/1.1",
               "h2"
@@ -3050,11 +2989,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "edge"
           }
         }
       },
@@ -3064,7 +2999,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -3086,53 +3021,20 @@
             "host": "dearsail.com",
             "mode": "auto",
             "extra": {
-              "host": "",
-              "path": "",
-              "mode": "",
-              "headers": null,
-              "xPaddingBytes": "100-1000",
-              "xPaddingObfsMode": false,
-              "xPaddingKey": "",
-              "xPaddingHeader": "",
-              "xPaddingPlacement": "",
-              "xPaddingMethod": "",
-              "uplinkHTTPMethod": "",
-              "sessionIDPlacement": "",
-              "sessionIDKey": "",
-              "sessionIDTable": "",
-              "sessionIDLength": "0",
-              "seqPlacement": "",
-              "seqKey": "",
-              "uplinkDataPlacement": "",
-              "uplinkDataKey": "",
-              "uplinkChunkSize": "0",
-              "noGRPCHeader": false,
-              "noSSEHeader": false,
-              "scMaxEachPostBytes": "1000000",
-              "scMinPostsIntervalMs": "30",
-              "scMaxBufferedPosts": 0,
-              "scStreamUpServerSecs": "0",
-              "serverMaxHeaderBytes": 0,
               "xmux": {
-                "maxConcurrency": "16-32",
-                "maxConnections": "0",
                 "cMaxReuseTimes": "64-128",
-                "hMaxRequestTimes": "0",
-                "hMaxReusableSecs": "0",
-                "hKeepAlivePeriod": 0
+                "maxConcurrency": "16-32",
+                "maxConnections": 0
               },
-              "downloadSettings": null,
-              "extra": null
+              "xPaddingBytes": "100-1000",
+              "scMaxEachPostBytes": 1000000,
+              "scMinPostsIntervalMs": 30
             }
           },
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "ios"
           }
         }
       },
@@ -3142,7 +3044,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -3164,53 +3066,20 @@
             "host": "dearsail.com",
             "mode": "auto",
             "extra": {
-              "host": "",
-              "path": "",
-              "mode": "",
-              "headers": null,
-              "xPaddingBytes": "100-1000",
-              "xPaddingObfsMode": false,
-              "xPaddingKey": "",
-              "xPaddingHeader": "",
-              "xPaddingPlacement": "",
-              "xPaddingMethod": "",
-              "uplinkHTTPMethod": "",
-              "sessionIDPlacement": "",
-              "sessionIDKey": "",
-              "sessionIDTable": "",
-              "sessionIDLength": "0",
-              "seqPlacement": "",
-              "seqKey": "",
-              "uplinkDataPlacement": "",
-              "uplinkDataKey": "",
-              "uplinkChunkSize": "0",
-              "noGRPCHeader": false,
-              "noSSEHeader": false,
-              "scMaxEachPostBytes": "1000000",
-              "scMinPostsIntervalMs": "30",
-              "scMaxBufferedPosts": 0,
-              "scStreamUpServerSecs": "0",
-              "serverMaxHeaderBytes": 0,
               "xmux": {
-                "maxConcurrency": "16-32",
-                "maxConnections": "0",
                 "cMaxReuseTimes": "64-128",
-                "hMaxRequestTimes": "0",
-                "hMaxReusableSecs": "0",
-                "hKeepAlivePeriod": 0
+                "maxConcurrency": "16-32",
+                "maxConnections": 0
               },
-              "downloadSettings": null,
-              "extra": null
+              "xPaddingBytes": "100-1000",
+              "scMaxEachPostBytes": 1000000,
+              "scMinPostsIntervalMs": 30
             }
           },
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "qq"
           }
         }
       },
@@ -3220,6 +3089,51 @@
         "settings": {
           "vnext": [
             {
+              "address": "slimelk.com",
+              "port": 443,
+              "users": [
+                {
+                  "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "sockopt": {
+            "tcpKeepAliveIdle": 300,
+            "tcpKeepAliveInterval": 60
+          },
+          "xhttpSettings": {
+            "path": "/api/v1/upload",
+            "host": "dearsail.com",
+            "mode": "auto",
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": "64-128",
+                "maxConcurrency": "16-32",
+                "maxConnections": 0
+              },
+              "xPaddingBytes": "100-1000",
+              "scMaxEachPostBytes": 1000000,
+              "scMinPostsIntervalMs": 30
+            }
+          },
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "dearsail.com",
+            "fingerprint": "safari"
+          }
+        }
+      },
+      {
+        "tag": "⚪ VETMA | БС | Узел 012",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "185.86.145.118",
               "port": 443,
               "users": [
@@ -3284,42 +3198,11 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 012",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "slimelk.com",
-              "port": 443,
-              "users": [
-                {
-                  "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "xhttpSettings": {
-            "path": "/api/v1/upload",
-            "host": "dearsail.com",
-            "mode": "auto"
-          },
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "dearsail.com",
-            "fingerprint": "ios"
+            "fingerprint": "edge",
+            "alpn": [
+              "http/1.1",
+              "h2"
+            ]
           }
         }
       },
@@ -3329,7 +3212,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "slimelk.com",
+              "address": "185.86.145.118",
               "port": 443,
               "users": [
                 {
@@ -3349,12 +3232,55 @@
           "xhttpSettings": {
             "path": "/api/v1/upload",
             "host": "dearsail.com",
-            "mode": "auto"
+            "mode": "auto",
+            "extra": {
+              "host": "",
+              "path": "",
+              "mode": "",
+              "headers": null,
+              "xPaddingBytes": "100-1000",
+              "xPaddingObfsMode": false,
+              "xPaddingKey": "",
+              "xPaddingHeader": "",
+              "xPaddingPlacement": "",
+              "xPaddingMethod": "",
+              "uplinkHTTPMethod": "",
+              "sessionIDPlacement": "",
+              "sessionIDKey": "",
+              "sessionIDTable": "",
+              "sessionIDLength": "0",
+              "seqPlacement": "",
+              "seqKey": "",
+              "uplinkDataPlacement": "",
+              "uplinkDataKey": "",
+              "uplinkChunkSize": "0",
+              "noGRPCHeader": false,
+              "noSSEHeader": false,
+              "scMaxEachPostBytes": "1000000",
+              "scMinPostsIntervalMs": "30",
+              "scMaxBufferedPosts": 0,
+              "scStreamUpServerSecs": "0",
+              "serverMaxHeaderBytes": 0,
+              "xmux": {
+                "maxConcurrency": "16-32",
+                "maxConnections": "0",
+                "cMaxReuseTimes": "64-128",
+                "hMaxRequestTimes": "0",
+                "hMaxReusableSecs": "0",
+                "hKeepAlivePeriod": 0
+              },
+              "downloadSettings": null,
+              "extra": null
+            }
           },
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "qq"
+            "fingerprint": "firefox",
+            "alpn": [
+              "http/1.1",
+              "h2"
+            ]
           }
         }
       },
@@ -3384,12 +3310,26 @@
           "xhttpSettings": {
             "path": "/api/v1/upload",
             "host": "dearsail.com",
-            "mode": "auto"
+            "mode": "auto",
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": "64-128",
+                "maxConcurrency": "16-32",
+                "maxConnections": 0
+              },
+              "xPaddingBytes": "100-1000",
+              "scMaxEachPostBytes": 1000000,
+              "scMinPostsIntervalMs": 30
+            }
           },
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "android"
+            "fingerprint": "qq",
+            "alpn": [
+              "http/1.1",
+              "h2"
+            ]
           }
         }
       },
@@ -3399,7 +3339,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "slimelk.com",
+              "address": "185.86.145.118",
               "port": 443,
               "users": [
                 {
@@ -3419,12 +3359,55 @@
           "xhttpSettings": {
             "path": "/api/v1/upload",
             "host": "dearsail.com",
-            "mode": "auto"
+            "mode": "auto",
+            "extra": {
+              "host": "",
+              "path": "",
+              "mode": "",
+              "headers": null,
+              "xPaddingBytes": "100-1000",
+              "xPaddingObfsMode": false,
+              "xPaddingKey": "",
+              "xPaddingHeader": "",
+              "xPaddingPlacement": "",
+              "xPaddingMethod": "",
+              "uplinkHTTPMethod": "",
+              "sessionIDPlacement": "",
+              "sessionIDKey": "",
+              "sessionIDTable": "",
+              "sessionIDLength": "0",
+              "seqPlacement": "",
+              "seqKey": "",
+              "uplinkDataPlacement": "",
+              "uplinkDataKey": "",
+              "uplinkChunkSize": "0",
+              "noGRPCHeader": false,
+              "noSSEHeader": false,
+              "scMaxEachPostBytes": "1000000",
+              "scMinPostsIntervalMs": "30",
+              "scMaxBufferedPosts": 0,
+              "scStreamUpServerSecs": "0",
+              "serverMaxHeaderBytes": 0,
+              "xmux": {
+                "maxConcurrency": "16-32",
+                "maxConnections": "0",
+                "cMaxReuseTimes": "64-128",
+                "hMaxRequestTimes": "0",
+                "hMaxReusableSecs": "0",
+                "hKeepAlivePeriod": 0
+              },
+              "downloadSettings": null,
+              "extra": null
+            }
           },
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "firefox"
+            "fingerprint": "chrome",
+            "alpn": [
+              "http/1.1",
+              "h2"
+            ]
           }
         }
       },
@@ -3576,12 +3559,90 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "edge"
+            "fingerprint": "safari",
+            "alpn": [
+              "http/1.1",
+              "h2"
+            ]
           }
         }
       },
       {
         "tag": "⚪ VETMA | БС | Узел 018",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "185.86.145.118",
+              "port": 443,
+              "users": [
+                {
+                  "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "sockopt": {
+            "tcpKeepAliveIdle": 300,
+            "tcpKeepAliveInterval": 60
+          },
+          "xhttpSettings": {
+            "path": "/api/v1/upload",
+            "host": "dearsail.com",
+            "mode": "auto",
+            "extra": {
+              "host": "",
+              "path": "",
+              "mode": "",
+              "headers": null,
+              "xPaddingBytes": "100-1000",
+              "xPaddingObfsMode": false,
+              "xPaddingKey": "",
+              "xPaddingHeader": "",
+              "xPaddingPlacement": "",
+              "xPaddingMethod": "",
+              "uplinkHTTPMethod": "",
+              "sessionIDPlacement": "",
+              "sessionIDKey": "",
+              "sessionIDTable": "",
+              "sessionIDLength": "0",
+              "seqPlacement": "",
+              "seqKey": "",
+              "uplinkDataPlacement": "",
+              "uplinkDataKey": "",
+              "uplinkChunkSize": "0",
+              "noGRPCHeader": false,
+              "noSSEHeader": false,
+              "scMaxEachPostBytes": "1000000",
+              "scMinPostsIntervalMs": "30",
+              "scMaxBufferedPosts": 0,
+              "scStreamUpServerSecs": "0",
+              "serverMaxHeaderBytes": 0,
+              "xmux": {
+                "maxConcurrency": "16-32",
+                "maxConnections": "0",
+                "cMaxReuseTimes": "64-128",
+                "hMaxRequestTimes": "0",
+                "hMaxReusableSecs": "0",
+                "hKeepAlivePeriod": 0
+              },
+              "downloadSettings": null,
+              "extra": null
+            }
+          },
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "dearsail.com",
+            "fingerprint": "qq"
+          }
+        }
+      },
+      {
+        "tag": "⚪ VETMA | БС | Узел 019",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -3621,49 +3682,11 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "qq",
+            "fingerprint": "edge",
             "alpn": [
               "http/1.1",
               "h2"
             ]
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 019",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "5.42.97.234",
-              "port": 2098,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
-          },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "firefox",
-            "publicKey": "akS3i9iKri2Q7S6f9yYJN7PSlk5b79BAo8iiKVTvjV0"
           }
         }
       },
@@ -3673,36 +3696,42 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "xhttp",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
+          "xhttpSettings": {
+            "path": "/api/v1/upload",
+            "host": "dearsail.com",
+            "mode": "auto",
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": "64-128",
+                "maxConcurrency": "16-32",
+                "maxConnections": 0
+              },
+              "xPaddingBytes": "100-1000",
+              "scMaxEachPostBytes": 1000000,
+              "scMinPostsIntervalMs": 30
             }
           },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "qq",
-            "publicKey": "DQtyjpIVrAMOHnUvjibBSXVRnm8UYtc7WXJdmJ5JP0U",
-            "shortId": "ea763853dad193a3"
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "dearsail.com",
+            "fingerprint": "firefox"
           }
         }
       },
@@ -3712,35 +3741,33 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.42.97.234",
-              "port": 2098,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": false
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "android",
-            "publicKey": "akS3i9iKri2Q7S6f9yYJN7PSlk5b79BAo8iiKVTvjV0"
+            "serverName": "dl.google.com",
+            "fingerprint": "chrome",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3750,35 +3777,33 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.42.97.234",
-              "port": 2098,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "edge",
-            "publicKey": "akS3i9iKri2Q7S6f9yYJN7PSlk5b79BAo8iiKVTvjV0"
+            "serverName": "dl.google.com",
+            "fingerprint": "chrome",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3788,35 +3813,33 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.42.97.234",
-              "port": 2098,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "ios",
-            "publicKey": "akS3i9iKri2Q7S6f9yYJN7PSlk5b79BAo8iiKVTvjV0"
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3826,36 +3849,33 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": false
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "android",
-            "publicKey": "DQtyjpIVrAMOHnUvjibBSXVRnm8UYtc7WXJdmJ5JP0U",
-            "shortId": "ea763853dad193a3"
+            "serverName": "dl.google.com",
+            "fingerprint": "edge",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3865,36 +3885,33 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": false
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "edge",
-            "publicKey": "DQtyjpIVrAMOHnUvjibBSXVRnm8UYtc7WXJdmJ5JP0U",
-            "shortId": "ea763853dad193a3"
+            "serverName": "dl.google.com",
+            "fingerprint": "ios",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3904,36 +3921,33 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "raw",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
+            "tcpKeepAliveInterval": 60
           },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": false
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "ios",
-            "publicKey": "DQtyjpIVrAMOHnUvjibBSXVRnm8UYtc7WXJdmJ5JP0U",
-            "shortId": "ea763853dad193a3"
+            "serverName": "dl.google.com",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3943,11 +3957,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 8443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                   "encryption": "none"
                 }
               ]
@@ -3955,32 +3969,21 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
             "tcpKeepAliveInterval": 60
           },
-          "xhttpSettings": {
-            "path": "/aa484f07313d",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": false
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "android",
-            "publicKey": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
-            "shortId": "de4f7eb4c550e8dd"
+            "serverName": "dl.google.com",
+            "fingerprint": "safari",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -3990,11 +3993,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 8443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                   "encryption": "none"
                 }
               ]
@@ -4002,32 +4005,21 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
             "tcpKeepAliveInterval": 60
           },
-          "xhttpSettings": {
-            "path": "/aa484f07313d",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "edge",
-            "publicKey": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
-            "shortId": "de4f7eb4c550e8dd"
+            "serverName": "dl.google.com",
+            "fingerprint": "android",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -4037,11 +4029,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 8443,
+              "address": "176.108.243.97",
+              "port": 9881,
               "users": [
                 {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
+                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
                   "encryption": "none"
                 }
               ]
@@ -4049,32 +4041,21 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "grpc",
           "sockopt": {
             "tcpKeepAliveIdle": 300,
             "tcpKeepAliveInterval": 60
           },
-          "xhttpSettings": {
-            "path": "/aa484f07313d",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
+          "grpcSettings": {
+            "serviceName": "grpc-tunnel",
+            "multiMode": true
           },
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "firefox",
-            "publicKey": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
-            "shortId": "de4f7eb4c550e8dd"
+            "serverName": "dl.google.com",
+            "fingerprint": "ios",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabb"
           }
         }
       },
@@ -4084,305 +4065,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "service.13sub.top",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "xhttpSettings": {
-            "path": "/aa484f07313d",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "qq",
-            "publicKey": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
-            "shortId": "de4f7eb4c550e8dd"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 031",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": false
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "edge",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 032",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": false
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "qq",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 033",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": true
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "chrome",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 034",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": false
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "chrome",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 035",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": false
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "safari",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 036",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": true
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "android",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 037",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "176.108.243.97",
-              "port": 9881,
-              "users": [
-                {
-                  "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-tunnel",
-            "multiMode": true
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "ios",
-            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-            "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 038",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "176.108.243.97",
               "port": 9881,
               "users": [
@@ -4410,377 +4092,6 @@
             "fingerprint": "qq",
             "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
             "shortId": "aabb"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 039",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2088,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
-          },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "qq",
-            "publicKey": "aOQg_YwR1Kv0F60Z132coDe5kD8nUaur1OSZKGO9NGc",
-            "shortId": "a899f920ee758000"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 040",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2088,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
-          },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "chrome",
-            "publicKey": "aOQg_YwR1Kv0F60Z132coDe5kD8nUaur1OSZKGO9NGc",
-            "shortId": "a899f920ee758000"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 041",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2088,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
-          },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "firefox",
-            "publicKey": "aOQg_YwR1Kv0F60Z132coDe5kD8nUaur1OSZKGO9NGc",
-            "shortId": "a899f920ee758000"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 042",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2088,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60,
-            "dialerProxy": "fragment"
-          },
-          "rawSettings": {
-            "header": {
-              "type": "none"
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "ios",
-            "publicKey": "aOQg_YwR1Kv0F60Z132coDe5kD8nUaur1OSZKGO9NGc",
-            "shortId": "a899f920ee758000"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 043",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2089,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "xhttpSettings": {
-            "path": "/5f45641c0fe5",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "android",
-            "publicKey": "XIETqP68PagHBdbhSLNsZbXoyQ8-mMTAV_uKPyLUSw4",
-            "shortId": "f7bf206837391a87"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 044",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2089,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "xhttpSettings": {
-            "path": "/5f45641c0fe5",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "ios",
-            "publicKey": "XIETqP68PagHBdbhSLNsZbXoyQ8-mMTAV_uKPyLUSw4",
-            "shortId": "f7bf206837391a87"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 045",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2089,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "xhttpSettings": {
-            "path": "/5f45641c0fe5",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "qq",
-            "publicKey": "XIETqP68PagHBdbhSLNsZbXoyQ8-mMTAV_uKPyLUSw4",
-            "shortId": "f7bf206837391a87"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 046",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "service.13sub.top",
-              "port": 2089,
-              "users": [
-                {
-                  "id": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
-          },
-          "xhttpSettings": {
-            "path": "/5f45641c0fe5",
-            "host": "www.ozon.ru",
-            "mode": "auto",
-            "extra": {
-              "xmux": {
-                "cMaxReuseTimes": 0,
-                "maxConcurrency": "0",
-                "maxConnections": 2,
-                "hKeepAlivePeriod": 0,
-                "hMaxRequestTimes": "100-200",
-                "hMaxReusableSecs": "300-600"
-              }
-            }
-          },
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ozon.ru",
-            "fingerprint": "safari",
-            "publicKey": "XIETqP68PagHBdbhSLNsZbXoyQ8-mMTAV_uKPyLUSw4",
-            "shortId": "f7bf206837391a87"
-          }
-        }
-      },
-      {
-        "tag": "⚪ VETMA | БС | Узел 047",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "189.74.114.179",
-          "port": 54183
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "145d697e-d4ae-4ffa-a0dc-699361ad9b7f"
-          },
-          "tlsSettings": {
-            "serverName": "volgawavegrid.top",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "sockopt": {
-            "tcpKeepAliveIdle": 300,
-            "tcpKeepAliveInterval": 60
           }
         }
       }
@@ -4866,12 +4177,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -4932,8 +4243,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -4990,8 +4300,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5012,8 +4321,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5034,8 +4342,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5056,8 +4363,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5078,8 +4384,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5100,8 +4405,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5122,8 +4426,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5144,8 +4447,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5166,8 +4468,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5188,8 +4489,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5210,8 +4510,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5232,8 +4531,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5310,25 +4608,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -5377,11 +4656,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "android"
           }
         },
         "tag": "vetma-bs-manual-001 | 🇧🇬 VETMA | БС | Болгария 01"
@@ -5447,12 +4722,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -5513,8 +4788,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5571,8 +4845,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5593,8 +4866,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5615,8 +4887,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5637,8 +4908,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5659,8 +4929,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5681,8 +4950,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5703,8 +4971,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5725,8 +4992,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5747,8 +5013,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5769,8 +5034,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5791,8 +5055,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5813,8 +5076,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -5891,25 +5153,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -5958,7 +5201,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "chrome"
+            "fingerprint": "edge"
           }
         },
         "tag": "vetma-bs-manual-002 | 🇧🇬 VETMA | БС | Болгария 02"
@@ -6024,12 +5267,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -6090,8 +5333,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6148,8 +5390,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6170,8 +5411,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6192,8 +5432,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6214,8 +5453,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6236,8 +5474,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6258,8 +5495,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6280,8 +5516,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6302,8 +5537,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6324,8 +5558,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6346,8 +5579,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6368,8 +5600,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6390,8 +5621,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6467,25 +5697,6 @@
       }
     ],
     "outbounds": [
-      {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
       {
         "tag": "direct",
         "protocol": "freedom",
@@ -6601,12 +5812,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -6667,8 +5878,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6725,8 +5935,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6747,8 +5956,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6769,8 +5977,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6791,8 +5998,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6813,8 +6019,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6835,8 +6040,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6857,8 +6061,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6879,8 +6082,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6901,8 +6103,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6923,8 +6124,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6945,8 +6145,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -6967,8 +6166,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7045,25 +6243,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -7112,7 +6291,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "qq"
+            "fingerprint": "ios"
           }
         },
         "tag": "vetma-bs-manual-004 | 🇧🇬 VETMA | БС | Болгария 04"
@@ -7178,12 +6357,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -7244,8 +6423,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7302,8 +6480,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7324,8 +6501,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7346,8 +6522,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7368,8 +6543,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7390,8 +6564,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7412,8 +6585,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7434,8 +6606,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7456,8 +6627,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7478,8 +6648,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7500,8 +6669,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7522,8 +6690,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7544,8 +6711,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7622,25 +6788,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -7683,13 +6830,13 @@
           "network": "xhttp",
           "security": "tls",
           "xhttpSettings": {
-            "path": "/api/v1/upload",
+            "path": "%2Fapi%2Fv1%2Fupload",
             "mode": "auto",
             "host": "dearsail.com"
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari"
+            "fingerprint": "android"
           }
         },
         "tag": "vetma-bs-manual-005 | 🇧🇬 VETMA | БС | Болгария 05"
@@ -7755,12 +6902,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -7821,8 +6968,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7879,8 +7025,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7901,8 +7046,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7923,8 +7067,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7945,8 +7088,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7967,8 +7109,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -7989,8 +7130,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8011,8 +7151,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8033,8 +7172,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8055,8 +7193,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8077,8 +7214,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8099,8 +7235,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8121,8 +7256,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8199,25 +7333,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -8266,7 +7381,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "android"
+            "fingerprint": "chrome"
           }
         },
         "tag": "vetma-bs-manual-006 | 🇧🇬 VETMA | БС | Болгария 06"
@@ -8332,12 +7447,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -8398,8 +7513,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8456,8 +7570,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8478,8 +7591,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8500,8 +7612,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8522,8 +7633,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8544,8 +7654,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8566,8 +7675,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8588,8 +7696,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8610,8 +7717,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8632,8 +7738,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8654,8 +7759,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8676,8 +7780,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8698,8 +7801,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -8776,25 +7878,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -8843,7 +7926,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "qq"
+            "fingerprint": "firefox"
           }
         },
         "tag": "vetma-bs-manual-007 | 🇧🇬 VETMA | БС | Болгария 07"
@@ -8909,12 +7992,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -8975,8 +8058,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9033,8 +8115,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9055,8 +8136,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9077,8 +8157,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9099,8 +8178,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9121,8 +8199,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9143,8 +8220,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9165,8 +8241,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9187,8 +8262,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9209,8 +8283,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9231,8 +8304,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9253,8 +8325,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9275,8 +8346,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9353,25 +8423,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -9399,7 +8450,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "slimelk.com",
+              "address": "185.86.145.118",
               "port": 443,
               "users": [
                 {
@@ -9414,17 +8465,13 @@
           "network": "xhttp",
           "security": "tls",
           "xhttpSettings": {
-            "path": "/api/v1/upload",
+            "path": "%2Fapi%2Fv1%2Fupload",
             "mode": "auto",
             "host": "dearsail.com"
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "edge",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "qq"
           }
         },
         "tag": "vetma-bs-manual-008 | 🇧🇬 VETMA | БС | Болгария 08"
@@ -9490,12 +8537,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -9556,8 +8603,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9614,8 +8660,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9636,8 +8681,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9658,8 +8702,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9680,8 +8723,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9702,8 +8744,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9724,8 +8765,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9746,8 +8786,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9768,8 +8807,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9790,8 +8828,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9812,8 +8849,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9834,8 +8870,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9856,8 +8891,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -9934,25 +8968,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -10001,7 +9016,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios",
+            "fingerprint": "firefox",
             "alpn": [
               "http/1.1",
               "h2"
@@ -10071,12 +9086,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -10137,8 +9152,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10195,8 +9209,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10217,8 +9230,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10239,8 +9251,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10261,8 +9272,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10283,8 +9293,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10305,8 +9314,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10327,8 +9335,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10349,8 +9356,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10371,8 +9377,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10393,8 +9398,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10415,8 +9419,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10437,8 +9440,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10515,25 +9517,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -10582,7 +9565,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari",
+            "fingerprint": "ios",
             "alpn": [
               "http/1.1",
               "h2"
@@ -10652,12 +9635,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -10718,8 +9701,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10776,8 +9758,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10798,8 +9779,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10820,8 +9800,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10842,8 +9821,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10864,8 +9842,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10886,8 +9863,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10908,8 +9884,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10930,8 +9905,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10952,8 +9926,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10974,8 +9947,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -10996,8 +9968,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11018,8 +9989,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11096,25 +10066,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -11142,7 +10093,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -11163,7 +10114,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios",
+            "fingerprint": "safari",
             "alpn": [
               "http/1.1",
               "h2"
@@ -11233,12 +10184,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -11299,8 +10250,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11357,8 +10307,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11379,8 +10328,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11401,8 +10349,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11423,8 +10370,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11445,8 +10391,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11467,8 +10412,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11489,8 +10433,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11511,8 +10454,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11533,8 +10475,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11555,8 +10496,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11577,8 +10517,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11599,8 +10538,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11677,25 +10615,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -11723,7 +10642,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -11744,11 +10663,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "safari",
-            "alpn": [
-              "http/1.1",
-              "h2"
-            ]
+            "fingerprint": "edge"
           }
         },
         "tag": "vetma-bs-manual-012 | 🇧🇬 VETMA | БС | Болгария 12"
@@ -11814,12 +10729,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -11880,8 +10795,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11938,8 +10852,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11960,8 +10873,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -11982,8 +10894,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12004,8 +10915,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12026,8 +10936,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12048,8 +10957,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12070,8 +10978,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12092,8 +10999,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12114,8 +11020,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12136,8 +11041,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12158,8 +11062,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12180,8 +11083,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12258,25 +11160,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -12304,7 +11187,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -12391,12 +11274,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -12457,8 +11340,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12515,8 +11397,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12537,8 +11418,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12559,8 +11439,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12581,8 +11460,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12603,8 +11481,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12625,8 +11502,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12647,8 +11523,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12669,8 +11544,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12691,8 +11565,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12713,8 +11586,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12735,8 +11607,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12757,8 +11628,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -12835,25 +11705,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -12881,7 +11732,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.118",
+              "address": "slimelk.com",
               "port": 443,
               "users": [
                 {
@@ -12896,13 +11747,13 @@
           "network": "xhttp",
           "security": "tls",
           "xhttpSettings": {
-            "path": "%2Fapi%2Fv1%2Fupload",
+            "path": "/api/v1/upload",
             "mode": "auto",
             "host": "dearsail.com"
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "edge"
+            "fingerprint": "qq"
           }
         },
         "tag": "vetma-bs-manual-014 | 🇧🇬 VETMA | БС | Болгария 14"
@@ -12968,12 +11819,12 @@
       "name": "⚪ VETMA | АВТО БС",
       "generator": "VETMA VPN • upstream Igareck",
       "notes": [
-        "47 white-list candidate nodes",
+        "30 white-list candidate nodes",
         "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
       ],
       "client": "Happ",
       "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "source_datetime": "2026-12-18 09:19 Moscow"
+      "source_datetime": "2026-12-18 11:49 Moscow"
     },
     "log": {
       "loglevel": "warning"
@@ -13034,8 +11885,7 @@
             "domain:local",
             "domain:lan",
             "regexp:^[^.]+$",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13092,8 +11942,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13114,8 +11963,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13136,8 +11984,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13158,8 +12005,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13180,8 +12026,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13202,8 +12047,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13224,8 +12068,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13246,8 +12089,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13268,8 +12110,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13290,8 +12131,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13312,8 +12152,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13334,8 +12173,7 @@
             "full:wikimedia-dns.org",
             "full:dns.hostux.net",
             "full:blank.dnsforge.de",
-            "full:slimelk.com",
-            "full:service.13sub.top"
+            "full:slimelk.com"
           ],
           "skipFallback": true,
           "queryStrategy": "UseIPv4",
@@ -13412,25 +12250,6 @@
     ],
     "outbounds": [
       {
-        "tag": "fragment",
-        "protocol": "freedom",
-        "settings": {
-          "fragment": {
-            "packets": "1-3",
-            "length": "50-100",
-            "interval": "10-20",
-            "maxSplit": "10"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "50-150",
-              "delay": "10-50"
-            }
-          ]
-        }
-      },
-      {
         "tag": "direct",
         "protocol": "freedom",
         "settings": {
@@ -13479,7 +12298,7 @@
           },
           "tlsSettings": {
             "serverName": "dearsail.com",
-            "fingerprint": "ios"
+            "fingerprint": "safari"
           }
         },
         "tag": "vetma-bs-manual-015 | 🇧🇬 VETMA | БС | Болгария 15"
