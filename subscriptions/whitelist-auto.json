@@ -3,12 +3,12 @@
     "name": "⚪ VETMA | АВТО БС",
     "generator": "VETMA VPN • upstream Igareck",
     "notes": [
-      "89 white-list candidate nodes",
+      "53 white-list candidate nodes",
       "Separate leastPing selector; candidates are not guaranteed to bypass every ISP restriction"
     ],
     "client": "Happ",
     "source": "Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "source_datetime": "2026-12-29 05:41 Moscow"
+    "source_datetime": "2026-12-29 15:04 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -68,8 +68,7 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$",
-          "full:vr.nehtar.ru"
+          "regexp:^[^.]+$"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -125,8 +124,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -146,8 +144,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -167,8 +164,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -188,8 +184,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -209,8 +204,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -230,8 +224,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -251,8 +244,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -272,8 +264,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -293,8 +284,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -314,8 +304,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -335,8 +324,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -356,8 +344,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:vr.nehtar.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -439,11 +426,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.165",
-            "port": 443,
+            "address": "45.12.19.163",
+            "port": 8443,
             "users": [
               {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "id": "cc762291-9400-426b-893d-c946555e8686",
                 "encryption": "none"
               }
             ]
@@ -451,21 +438,24 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "ios",
+          "serverName": "veylr.org",
+          "fingerprint": "android",
           "alpn": [
-            "h2"
+            "http/1.1"
           ]
         }
       }
@@ -476,11 +466,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.165",
-            "port": 443,
+            "address": "45.12.19.163",
+            "port": 8443,
             "users": [
               {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "id": "cc762291-9400-426b-893d-c946555e8686",
                 "encryption": "none"
               }
             ]
@@ -488,20 +478,25 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "edge"
+          "serverName": "veylr.org",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -511,36 +506,37 @@
       "settings": {
         "vnext": [
           {
-            "address": "195.133.61.26",
-            "port": 8447,
+            "address": "45.12.19.163",
+            "port": 8443,
             "users": [
               {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cooolbox.bg",
-          "fingerprint": "chrome",
-          "publicKey": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
-          "shortId": "44087498a48b1bce"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -550,36 +546,37 @@
       "settings": {
         "vnext": [
           {
-            "address": "195.133.61.26",
-            "port": 8447,
+            "address": "45.12.19.163",
+            "port": 8443,
             "users": [
               {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cooolbox.bg",
-          "fingerprint": "ios",
-          "publicKey": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
-          "shortId": "44087498a48b1bce"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -589,36 +586,37 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.244.221",
-            "port": 443,
+            "address": "45.12.19.163",
+            "port": 8443,
             "users": [
               {
-                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "thumbs.stream-book.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "veylr.org",
           "fingerprint": "qq",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -628,89 +626,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.244.221",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 459,
             "users": [
               {
-                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "thumbs.stream-book.com",
-          "fingerprint": "safari",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 007",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "176.108.244.221",
-            "port": 443,
-            "users": [
-              {
-                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "thumbs.stream-book.com",
-          "fingerprint": "firefox",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 008",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.247.88",
-            "port": 457,
-            "users": [
-              {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "id": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
                 "encryption": "none"
               }
             ]
@@ -729,8 +649,82 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 007",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.23.54.145",
+            "port": 459,
+            "users": [
+              {
+                "id": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
           "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "⚪ VETMA | БС | Узел 008",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.23.54.145",
+            "port": 459,
+            "users": [
+              {
+                "id": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "firefox",
           "alpn": [
             "h2"
           ]
@@ -743,11 +737,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.247.88",
-            "port": 457,
+            "address": "5.23.54.145",
+            "port": 459,
             "users": [
               {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "id": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
                 "encryption": "none"
               }
             ]
@@ -766,8 +760,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "edge",
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "ios",
           "alpn": [
             "h2"
           ]
@@ -780,11 +774,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.247.88",
-            "port": 457,
+            "address": "5.23.54.145",
+            "port": 459,
             "users": [
               {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "id": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
                 "encryption": "none"
               }
             ]
@@ -803,8 +797,11 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "edge"
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -814,11 +811,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.247.88",
-            "port": 457,
+            "address": "45.12.19.163",
+            "port": 8443,
             "users": [
               {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "id": "cc762291-9400-426b-893d-c946555e8686",
                 "encryption": "none"
               }
             ]
@@ -826,19 +823,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "veylr.org"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "firefox"
+          "serverName": "veylr.org",
+          "fingerprint": "safari",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -848,11 +851,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.247.88",
-            "port": 457,
+            "address": "66.90.90.165",
+            "port": 443,
             "users": [
               {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -860,19 +863,23 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "qq"
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -882,11 +889,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "72.56.247.88",
-            "port": 457,
+            "address": "66.90.90.165",
+            "port": 443,
             "users": [
               {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -894,19 +901,20 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "firefox",
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "chrome",
           "alpn": [
             "h2"
           ]
@@ -919,36 +927,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
-          "fingerprint": "chrome",
-          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
-          "shortId": "ad0cb77acd87a7ca"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -958,36 +965,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
-          "fingerprint": "edge",
-          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
-          "shortId": "ad0cb77acd87a7ca"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "qq",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -997,36 +1003,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
-          "fingerprint": "firefox",
-          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
-          "shortId": "ad0cb77acd87a7ca"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1036,36 +1041,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
-          "fingerprint": "ios",
-          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
-          "shortId": "ad0cb77acd87a7ca"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1075,36 +1078,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d028741e-5dc5-40d4-9b9f-f5889e7e96f8",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
-          "fingerprint": "qq",
-          "publicKey": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
-          "shortId": "ad0cb77acd87a7ca"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1114,11 +1115,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
-            "port": 2443,
+            "address": "66.90.90.165",
+            "port": 443,
             "users": [
               {
-                "id": "b7ce5ab4-979a-4914-a223-55ffb05db2f9",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -1126,21 +1127,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-service",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
           "fingerprint": "firefox",
-          "publicKey": "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8",
-          "shortId": "ab90218fde328913"
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1150,11 +1152,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.246.15",
-            "port": 2443,
+            "address": "66.90.90.165",
+            "port": 443,
             "users": [
               {
-                "id": "b7ce5ab4-979a-4914-a223-55ffb05db2f9",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -1162,21 +1164,22 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-service",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ru-cdn.cdn-ozon.icu",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
           "fingerprint": "ios",
-          "publicKey": "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8",
-          "shortId": "ab90218fde328913"
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1186,36 +1189,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "195.133.61.26",
-            "port": 8445,
+            "address": "66.90.90.165",
+            "port": 443,
             "users": [
               {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.bouyguestelecom.fr",
-          "fingerprint": "chrome",
-          "publicKey": "-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ",
-          "shortId": "e17cc0e119c309e5"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1225,36 +1226,32 @@
       "settings": {
         "vnext": [
           {
-            "address": "195.133.61.26",
-            "port": 8445,
+            "address": "66.90.90.165",
+            "port": 443,
             "users": [
               {
-                "id": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.bouyguestelecom.fr",
-          "fingerprint": "ios",
-          "publicKey": "-06whpO_8S6pIllqOaex5hXNs3Hr5Qy-d3VEpjNkKGQ",
-          "shortId": "e17cc0e119c309e5"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "android"
         }
       }
     },
@@ -1264,36 +1261,32 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.241.210",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "staging.stream-book.com",
-          "fingerprint": "chrome",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -1303,36 +1296,32 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.241.210",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "staging.stream-book.com",
-          "fingerprint": "firefox",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -1342,11 +1331,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.202.139.78",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -1360,32 +1349,14 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus20-03.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "bonus20-03.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -1395,11 +1366,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.202.139.78",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -1413,32 +1384,14 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus20-03.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "bonus20-03.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "qq"
         }
       }
     },
@@ -1448,11 +1401,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.202.139.78",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
                 "encryption": "none"
               }
             ]
@@ -1466,32 +1419,14 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus20-03.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "bonus20-03.uiu.fyi",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "safari"
         }
       }
     },
@@ -1501,50 +1436,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.202.139.78",
+            "address": "160.5.218.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100003-2d72-11f1-b302-02423ef8bf65",
-                "encryption": "none"
+                "id": "b46c957d-1603-4070-bb5d-d42799792676",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus20-03.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus20-03.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "acc8aaia95.vortenix-data59.cfd",
+          "fingerprint": "chrome",
+          "publicKey": "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
         }
       }
     },
@@ -1554,50 +1474,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
+            "address": "160.5.218.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
-                "encryption": "none"
+                "id": "b46c957d-1603-4070-bb5d-d42799792676",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "acc8aaia95.vortenix-data59.cfd",
+          "fingerprint": "edge",
+          "publicKey": "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
         }
       }
     },
@@ -1607,50 +1512,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
+            "address": "160.5.218.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
-                "encryption": "none"
+                "id": "b46c957d-1603-4070-bb5d-d42799792676",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "acc8aaia95.vortenix-data59.cfd",
           "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "publicKey": "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
         }
       }
     },
@@ -1660,50 +1550,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
+            "address": "160.5.218.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
-                "encryption": "none"
+                "id": "b46c957d-1603-4070-bb5d-d42799792676",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "acc8aaia95.vortenix-data59.cfd",
           "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "publicKey": "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
         }
       }
     },
@@ -1713,50 +1588,35 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.97.207.242",
+            "address": "160.5.218.165",
             "port": 443,
             "users": [
               {
-                "id": "ac100002-45be-11f1-8f3a-0242c1313c60",
-                "encryption": "none"
+                "id": "b46c957d-1603-4070-bb5d-d42799792676",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "cdn-nsk-02.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn-nsk-02.uiu.fyi",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "acc8aaia95.vortenix-data59.cfd",
           "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
+          "publicKey": "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
         }
       }
     },
@@ -1766,11 +1626,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "46.229.214.66",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "11b79fbe-3350-45c8-8ce1-c9d159fea374",
                 "encryption": "none"
               }
             ]
@@ -1784,15 +1644,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "buratino",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s2.24buratino.ru",
           "fingerprint": "chrome",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1802,11 +1663,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "46.229.214.66",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "11b79fbe-3350-45c8-8ce1-c9d159fea374",
                 "encryption": "none"
               }
             ]
@@ -1820,15 +1681,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "buratino",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s2.24buratino.ru",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1838,11 +1700,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "46.229.214.66",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "11b79fbe-3350-45c8-8ce1-c9d159fea374",
                 "encryption": "none"
               }
             ]
@@ -1856,15 +1718,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
+          "serviceName": "buratino",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s2.24buratino.ru",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1874,11 +1737,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "46.229.214.66",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "11b79fbe-3350-45c8-8ce1-c9d159fea374",
                 "encryption": "none"
               }
             ]
@@ -1892,15 +1755,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
+          "serviceName": "buratino",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s2.24buratino.ru",
           "fingerprint": "ios",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1910,11 +1774,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "46.229.214.66",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "11b79fbe-3350-45c8-8ce1-c9d159fea374",
                 "encryption": "none"
               }
             ]
@@ -1928,15 +1792,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
+          "serviceName": "buratino",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s2.24buratino.ru",
           "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1946,11 +1811,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "5.23.54.145",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "8e37f4a1-6e10-4343-a3df-f8370910f676",
                 "encryption": "none"
               }
             ]
@@ -1964,15 +1829,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
+          "serviceName": "buratino",
           "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "safari",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -1982,11 +1848,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "5.23.54.145",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "8e37f4a1-6e10-4343-a3df-f8370910f676",
                 "encryption": "none"
               }
             ]
@@ -2000,15 +1866,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "buratino",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "firefox",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -2018,11 +1885,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "5.23.54.145",
+            "port": 453,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "8e37f4a1-6e10-4343-a3df-f8370910f676",
                 "encryption": "none"
               }
             ]
@@ -2036,15 +1903,16 @@
           "tcpKeepAliveInterval": 60
         },
         "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+          "serviceName": "buratino",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "safari",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -2054,36 +1922,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "85.249.128.34",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 453,
             "users": [
               {
-                "id": "3049b857-6869-401a-9e02-9b2b8e4562ff",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "8e37f4a1-6e10-4343-a3df-f8370910f676",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "xd2.nimbus.by",
-          "fingerprint": "chrome",
-          "publicKey": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
-          "shortId": "607d81a7ac93f3d9"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -2093,36 +1959,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "85.249.128.34",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 453,
             "users": [
               {
-                "id": "3049b857-6869-401a-9e02-9b2b8e4562ff",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "8e37f4a1-6e10-4343-a3df-f8370910f676",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "xd2.nimbus.by",
-          "fingerprint": "firefox",
-          "publicKey": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
-          "shortId": "607d81a7ac93f3d9"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -2132,11 +1996,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.12.19.163",
-            "port": 8443,
+            "address": "46.229.214.66",
+            "port": 455,
             "users": [
               {
-                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "id": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
                 "encryption": "none"
               }
             ]
@@ -2144,24 +2008,21 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "veylr.org"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "veylr.org",
-          "fingerprint": "android",
+          "serverName": "s2.24buratino.ru",
+          "fingerprint": "chrome",
           "alpn": [
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2172,11 +2033,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.12.19.163",
-            "port": 8443,
+            "address": "46.229.214.66",
+            "port": 455,
             "users": [
               {
-                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "id": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
                 "encryption": "none"
               }
             ]
@@ -2184,24 +2045,21 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "veylr.org"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "veylr.org",
-          "fingerprint": "chrome",
+          "serverName": "s2.24buratino.ru",
+          "fingerprint": "edge",
           "alpn": [
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2212,11 +2070,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.12.19.163",
-            "port": 8443,
+            "address": "46.229.214.66",
+            "port": 455,
             "users": [
               {
-                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "id": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
                 "encryption": "none"
               }
             ]
@@ -2224,24 +2082,21 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "veylr.org"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "veylr.org",
-          "fingerprint": "edge",
+          "serverName": "s2.24buratino.ru",
+          "fingerprint": "firefox",
           "alpn": [
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2252,11 +2107,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.12.19.163",
-            "port": 8443,
+            "address": "46.229.214.66",
+            "port": 455,
             "users": [
               {
-                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "id": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
                 "encryption": "none"
               }
             ]
@@ -2264,24 +2119,21 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "veylr.org"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "veylr.org",
-          "fingerprint": "firefox",
+          "serverName": "s2.24buratino.ru",
+          "fingerprint": "ios",
           "alpn": [
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2292,11 +2144,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.12.19.163",
-            "port": 8443,
+            "address": "46.229.214.66",
+            "port": 455,
             "users": [
               {
-                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "id": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
                 "encryption": "none"
               }
             ]
@@ -2304,24 +2156,21 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "veylr.org"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "veylr.org",
+          "serverName": "s2.24buratino.ru",
           "fingerprint": "qq",
           "alpn": [
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2332,11 +2181,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.12.19.163",
-            "port": 8443,
+            "address": "5.23.54.145",
+            "port": 455,
             "users": [
               {
-                "id": "cc762291-9400-426b-893d-c946555e8686",
+                "id": "c09ff94f-3572-4d46-ac57-4bf2217edb60",
                 "encryption": "none"
               }
             ]
@@ -2344,24 +2193,21 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "veylr.org"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "veylr.org",
-          "fingerprint": "safari",
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "android",
           "alpn": [
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2372,11 +2218,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.16.203.130",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 455,
             "users": [
               {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "id": "c09ff94f-3572-4d46-ac57-4bf2217edb60",
                 "encryption": "none"
               }
             ]
@@ -2384,26 +2230,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
+          "serverName": "s13.24buratino.ru",
           "fingerprint": "chrome",
           "alpn": [
-            "h2",
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2414,11 +2255,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.16.203.130",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 455,
             "users": [
               {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "id": "c09ff94f-3572-4d46-ac57-4bf2217edb60",
                 "encryption": "none"
               }
             ]
@@ -2426,26 +2267,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
+          "serverName": "s13.24buratino.ru",
           "fingerprint": "firefox",
           "alpn": [
-            "h2",
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2456,11 +2292,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.16.203.130",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 455,
             "users": [
               {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "id": "c09ff94f-3572-4d46-ac57-4bf2217edb60",
                 "encryption": "none"
               }
             ]
@@ -2468,26 +2304,21 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
+          "serverName": "s13.24buratino.ru",
           "fingerprint": "ios",
           "alpn": [
-            "h2",
-            "http/1.1"
+            "h2"
           ]
         }
       }
@@ -2498,11 +2329,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.16.203.130",
-            "port": 443,
+            "address": "5.23.54.145",
+            "port": 455,
             "users": [
               {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
+                "id": "c09ff94f-3572-4d46-ac57-4bf2217edb60",
                 "encryption": "none"
               }
             ]
@@ -2510,1438 +2341,27 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
+        "grpcSettings": {
+          "serviceName": "buratino",
+          "multiMode": false
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "qq",
+          "serverName": "s13.24buratino.ru",
+          "fingerprint": "safari",
           "alpn": [
-            "h2",
-            "http/1.1"
+            "h2"
           ]
         }
       }
     },
     {
       "tag": "⚪ VETMA | БС | Узел 053",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 054",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 055",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 056",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 057",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 058",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 059",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.247.88",
-            "port": 459,
-            "users": [
-              {
-                "id": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 060",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.247.88",
-            "port": 459,
-            "users": [
-              {
-                "id": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "s12.24buratino.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 061",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.128.165.227",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus30-04.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus30-04.uiu.fyi",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 062",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.128.165.227",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus30-04.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus30-04.uiu.fyi",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 063",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.128.165.227",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus30-04.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus30-04.uiu.fyi",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 064",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "37.128.165.227",
-            "port": 443,
-            "users": [
-              {
-                "id": "ac100002-8147-11f1-9abc-0242d899ed2a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v2/",
-          "host": "bonus30-04.uiu.fyi",
-          "mode": "auto",
-          "extra": {
-            "noGRPCHeader": false,
-            "scMaxEachPostBytes": 1000000,
-            "scMinPostsIntervalMs": 30,
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "hKeepAlivePeriod": 30,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "maxConnections": 1
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "bonus30-04.uiu.fyi",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 065",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "android",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 066",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 067",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 068",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 069",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 070",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 071",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "android",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 072",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 073",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 074",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 075",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 076",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "a96fc085.ferrin.uk",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 077",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "89.208.209.220",
-            "port": 443,
-            "users": [
-              {
-                "id": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "video-cache.stream-book.com",
-          "fingerprint": "chrome",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 078",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "89.208.209.220",
-            "port": 443,
-            "users": [
-              {
-                "id": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "video-cache.stream-book.com",
-          "fingerprint": "firefox",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 079",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "89.208.209.220",
-            "port": 443,
-            "users": [
-              {
-                "id": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "video-cache.stream-book.com",
-          "fingerprint": "safari",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 080",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.90.165",
-            "port": 443,
-            "users": [
-              {
-                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "a96fc085.ferrin.uk",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 081",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "160.5.211.229",
-            "port": 443,
-            "users": [
-              {
-                "id": "45b381fe-42cd-0002-9a4c-48cf5cbc0030",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "api.quietharbor.party",
-          "fingerprint": "chrome",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 082",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "160.5.211.229",
-            "port": 443,
-            "users": [
-              {
-                "id": "45b381fe-42cd-0002-9a4c-48cf5cbc0030",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "api.quietharbor.party",
-          "fingerprint": "safari",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 083",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "160.5.211.229",
-            "port": 443,
-            "users": [
-              {
-                "id": "45b381fe-42cd-0002-9a4c-48cf5cbc0030",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "api.quietharbor.party",
-          "fingerprint": "firefox",
-          "publicKey": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-          "shortId": "0d44312db16a14db"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 084",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "vr.nehtar.ru",
-            "port": 443,
-            "users": [
-              {
-                "id": "4cb693b4-3d8e-43f3-858f-2e0bb0718a3a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vr.nehtar.ru",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 085",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "vr.nehtar.ru",
-            "port": 443,
-            "users": [
-              {
-                "id": "4cb693b4-3d8e-43f3-858f-2e0bb0718a3a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vr.nehtar.ru",
-          "fingerprint": "firefox",
-          "alpn": [
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 086",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.247.88",
-            "port": 457,
-            "users": [
-              {
-                "id": "1b8a3382-bd9c-4d7b-9975-ee45e7b4590b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "s12.24buratino.ru"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 087",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "138.16.203.130",
-            "port": 443,
-            "users": [
-              {
-                "id": "e006929e-f674-000c-adfb-7f02f72a25b1",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/transport/xhttp",
-          "host": "138-16-203-130.sslip.io",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "138-16-203-130.sslip.io"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 088",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "72.56.247.88",
-            "port": 459,
-            "users": [
-              {
-                "id": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "buratino",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "s12.24buratino.ru"
-        }
-      }
-    },
-    {
-      "tag": "⚪ VETMA | БС | Узел 089",
       "protocol": "vless",
       "settings": {
         "vnext": [
